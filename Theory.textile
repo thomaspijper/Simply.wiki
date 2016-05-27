@@ -1,6 +1,9 @@
 ### How does Simply’s kinetic Monte Carlo method work?
 
-Placeholder
+
+
+
+
 
 ### Which reaction types is Simply capable of performing?
 
