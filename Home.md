@@ -36,4 +36,4 @@ If you’re using Simply for research, please cite it as follows:
 
 ### Contact
 
-Do you have suggestions, bug reports, feature requests, or do you just want to say hello? Feel free to drop me a line at tcpijper _at_ gmail _dot_ com. As a novice programmer, I’m always interested in code-related feedback.
+Do you have suggestions, bug reports, feature requests, or do you just want to say hello? Feel free to drop me a line at tcpijper _at_ gmail _dot_ com. I’m always interested in feedback.
