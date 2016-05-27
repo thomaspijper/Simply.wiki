@@ -12,11 +12,11 @@ The simulation capabilities of Simply are as follows:
 * simulation of various types reactions between singles molecules (incl. monomeric species), polymers, and multi-chain polymer complexes;
 * simulation of various types of polymerization systems, such as bulk radical polymerization, RAFT, ATRP, etc.
 * either generalized or explicit treatment of the chain lengths of individual polymeric species;
-* simulation heating and cooling of the reaction mixture;
-* the ability for the user to specify reaction rates that depend on additional variables, such as temperature, free volume, conversion, etc.
+* simulation of heating (by enthalpy of reaction) and cooling of the reaction mixture;
+* the ability for the user to specify rate constants that depend on additional variables, such as temperature, free volume, conversion, etc.
 
 Limitations that should be emphasized are:
-* for polymerizations with more than one monomer, Simply does not store the chain sequence of polymers;
+* for copolymerizations, Simply does not provide information on the chain sequence of polymers;
 * Simply cannot perform on-lattice kMC calculations. For a program that has such capabilities, please have a look at [kMClib](https://github.com/leetmaa/KMCLib).
 
 ### Citing
