@@ -2,8 +2,7 @@
 
 Simply starts with an analysis of all specified species, reactions, and rates constants. Based on the concentrations of species and specified rate constants, for each reaction the chemical rate is calculated. For a unimolecular reaction, the rate is simply:
 
-!https://github.com/thomaspijper/Simply/blob/master/wiki/formula1.png!
-
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula1.png)
 
 
 
