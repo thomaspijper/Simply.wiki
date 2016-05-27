@@ -1,0 +1,6 @@
+[Home](https://github.com/thomaspijper/Simply/wiki)
+[Theory](https://github.com/thomaspijper/Simply/wiki/Theory)
+[Setting up Simply](https://github.com/thomaspijper/Simply/wiki/Setting-up-Simply)
+[Creating input files](https://github.com/thomaspijper/Simply/wiki/Creating-input-files)
+[Running Simply](https://github.com/thomaspijper/Simply/wiki/Running-Simply)
+[Troubleshooting](https://github.com/thomaspijper/Simply/wiki/Troubleshooting)
