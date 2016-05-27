@@ -18,3 +18,16 @@ The simulation capabilities of Simply are as follows:
 Limitations that should be emphasized are:
 * for polymerizations with more than one monomer, Simply does not store the chain sequence of polymers;
 * Simply cannot perform on-lattice kMC calculations. For a program that has such capabilities, please have a look at [kMClib](https://github.com/leetmaa/KMCLib).
+
+## Citing
+If you’re using Simply for research, please cite it as follows:
+
+_Simply Monte Carlo simulation package[1], which is based on _paraPolySim_ by Chaffey-Millar et al.[2],[3]_
+
+    [1] Simply, https://github.com/thomaspijper/Simply/
+    [2] H. Chaffey-Millar, D. Stewart, M. M. T. Chakravarty, G. Keller, C. Barner-Kowollik _Macromol. Theory Simul._ **2007**, _16_, 575-592.
+    [3] G. Keller, H. Chaffey-Millar, M. M. T. Chakravarty, D. Stewart, C. Barner-Kowollik Specialising Simulator Generators for High-Performance Monte-Carlo Methods _Practical Aspects of Declarative Languages_ 10th International Symposium 2008. P. Hudak, D. S. Warren (Eds.) Springer Berlin Heidelberg, 2008; 4902, 116-132.
+
+## Contact
+
+Do you have suggestions, bug reports, feature requests, or do you just want to say hello? Feel free to drop me a line at tcpijper <at> gmail <dot> com. As a novice programmer, I’m always interested in code-related feedback.
