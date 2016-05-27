@@ -4,6 +4,10 @@ Simply starts with an analysis of all specified species, reactions, and rates co
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula1.png)
 
+with XA being the number of particles of a species A. For a bimolecular reaction, the chemical rate equals either:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula2.png)
+
 
 
 ### Which reaction types is Simply capable of performing?
