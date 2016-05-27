@@ -4,11 +4,50 @@ Simply starts with an analysis of all specified species, reactions, and rates co
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula1.png)
 
-with XA being the number of particles of a species A. For a bimolecular reaction, the chemical rate equals either:
+with _XA_ being the number of particles of a species _A_. For a bimolecular reaction, the chemical rate equals either:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula2.png)
 
+in the case of non-identical reacting species, or:
 
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula3.png)
+
+in the case of identical reacting species. As the rate constant _ki_ must be in units of _1/s_, it is modified in the case of a bimolecular reaction according to the following formula:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula4.png)
+
+whereby an additional multiplication by 2 is required in the case of identical reacting species. It should be noted that these transformations are automatically made by Simply’s generator program and should not be performed by the user.
+
+Each chemical rate _Ri_ is then converted to a probability _Pi_ according to the formula:
+
+   ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula5.png)
+
+with _r_ being the total number of reactions.
+
+From this initial state, the Monte Carlo algorithm proceeds as follows:
+
+1) A random number _u_ is calculated by multiplying a random number on the interval _(0,1]_ by the cumulative probability ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula6.png). For a reaction with an index _n_ in the range _1 ≤ n ≤ r_, if _u_ lies in the range:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula7.png)
+
+reaction _n_ is the reaction to be performed.
+
+2) The chosen reaction is performed and the particle counts of the species involved are adjusted. If the reaction involves one or two polymeric species, the reacting chain lengths are chosen using two new random numbers on the interval _(0,1)_.
+
+3) The time _t_ is advanced according to the formula:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula8.png)
+
+with _u’_ being a new random number on the interval _(0,1]_.
+
+4) The initial state is recalculated in order to account for change in particle counts. Simply will hereby only recalculate the rates of reactions for which the particle counts of its reactant(s) were changed. The algorithm will then proceed with step 1.
+
+
+In an effort to perform step 1 as efficiently as possible, Simply does not perform a linear scan through the different reaction probabilities until a reaction _n_ has been identified. Instead, the reaction is chosen through a binary probability tree with a number of leaves that a) is a power of 2 and b) that is at least equal to _r_. As an example, for a system consisting of 5 reactions, the probability tree is as follows:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/tree.png)
+
+Excess leafs hereby carry a probability of 0. The use of a binary tree gives the selection of a reaction a time complexity of only _O(log r)_ while a linear scan would have a time complexity of _O(r)_.
 
 ### Which reaction types is Simply capable of performing?
 
