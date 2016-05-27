@@ -22,7 +22,7 @@ Limitations that should be emphasized are:
 ## Citing
 If you’re using Simply for research, please cite it as follows:
 
-_Simply Monte Carlo simulation package[1], which is based on _paraPolySim_ by Chaffey-Millar et al.[2],[3]_
+    _Simply Monte Carlo simulation package[1], which is based on paraPolySim by Chaffey-Millar et al.[2],[3]_
 
     [1] Simply, https://github.com/thomaspijper/Simply/
     [2] H. Chaffey-Millar, D. Stewart, M. M. T. Chakravarty, G. Keller, C. Barner-Kowollik _Macromol. Theory Simul._ **2007**, _16_, 575-592.
