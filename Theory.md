@@ -53,7 +53,7 @@ Excess leafs hereby carry a probability of 0. The use of a binary tree gives the
 
 Placeholder
 
-### How are complexes are handled
+### How complexes are handled
 
 Placeholder
 
