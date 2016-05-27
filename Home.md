@@ -34,6 +34,14 @@ If you’re using Simply for research, please cite it as follows:
         International Symposium 2008. P. Hudak, D. S. Warren (Eds.) Springer Berlin 
         Heidelberg, 2008; 4902, 116-132.
 
+### License
+
+All code is released under the LGPL v3 license, with the exception of the dSFMT pseudorandom number generator (written by M. Saito and M. Matsumoto) which is released under the 3-clause BSD license.
+
 ### Contact
 
 Do you have suggestions, bug reports, feature requests, or do you just want to say hello? Feel free to drop me a line at tcpijper _at_ gmail _dot_ com. I’m always interested in feedback. As a novice programmer, I'm finding code-related feedback especially valuable.
+
+### Disclaimer
+
+This program is distributed in the hope that it will be useful, but without any warranty; without even the implied warranty of merchantability or fitness for a particular purpose.
