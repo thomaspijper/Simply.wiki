@@ -1,4 +1,4 @@
-## What is Simply?
+### What is Simply?
 
 Simply is a kinetic Monte Carlo simulator for polymerization reactions. It is based on _paraPolySim_ by Barner-Kowollik and coworkers and consists of two separate programs. The first (‘generator’) is Python program that interprets the user-provided input file and translates it into a C header file. The second (‘simulator’) is the actual simulation engine, written in C. The C code, when combined with the generated header file, compiles into a executable that is highly optimized for the kinetic system that is to be simulated.
 
@@ -6,7 +6,7 @@ One important goal of the program is to maximize computational efficiency, which
 
 Simply can run on Linux as well as Windows.
 
-## Capabilities and limitations
+### Capabilities and limitations
 
 The simulation capabilities of Simply are as follows:
 * simulation of various types reactions between singles molecules (incl. monomeric species), polymers, and multi-chain polymer complexes;
@@ -19,7 +19,7 @@ Limitations that should be emphasized are:
 * for polymerizations with more than one monomer, Simply does not store the chain sequence of polymers;
 * Simply cannot perform on-lattice kMC calculations. For a program that has such capabilities, please have a look at [kMClib](https://github.com/leetmaa/KMCLib).
 
-## Citing
+### Citing
 If you’re using Simply for research, please cite it as follows:
 
     Simply Monte Carlo simulation package[1], which is based on paraPolySim by 
@@ -34,6 +34,6 @@ If you’re using Simply for research, please cite it as follows:
         International Symposium 2008. P. Hudak, D. S. Warren (Eds.) Springer Berlin 
         Heidelberg, 2008; 4902, 116-132.
 
-## Contact
+### Contact
 
 Do you have suggestions, bug reports, feature requests, or do you just want to say hello? Feel free to drop me a line at tcpijper _at_ gmail _dot_ com. As a novice programmer, I’m always interested in code-related feedback.
