@@ -40,7 +40,7 @@ All code is released under the LGPL v3 license, with the exception of the dSFMT 
 
 ### Contact
 
-Do you have suggestions, bug reports, feature requests, or do you just want to say hello? Feel free to drop me a line at tcpijper _at_ gmail _dot_ com. I’m always interested in feedback. As a novice programmer, I'm finding code-related feedback especially valuable.
+Do you have suggestions, bug reports, feature requests, or do you just want to say hello? You can create an _issue_ on the Github page. If this for some reason doesn't suffice, feel free to drop me a line at tcpijper _at_ gmail _dot_ com. I’m always interested in feedback. As a novice programmer, I'm finding code-related feedback especially valuable.
 
 ### Disclaimer
 
