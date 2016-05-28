@@ -25,6 +25,8 @@ Each chemical rate _Ri_ is then converted to a probability _Pi_ according to the
 with _r_ being the total number of reactions.
 
 From this initial state, the Monte Carlo algorithm proceeds as follows:
+<br/>
+<br/>
 
 1) A random number _u_ is calculated by multiplying a random number on the interval _(0,1]_ by the cumulative probability ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula6.png). For a reaction with an index _n_ in the range _1 ≤ n ≤ r_, if _u_ lies in the range:
 
@@ -41,7 +43,8 @@ reaction _n_ is the reaction to be performed.
 with _u’_ being a new random number on the interval _(0,1]_.
 
 4) The initial state is recalculated in order to account for change in particle counts. Simply will hereby only recalculate the rates of reactions for which the particle counts of its reactant(s) were changed. The algorithm will then proceed with step 1.
-
+<br/>
+<br/>
 
 In an effort to perform step 1 as efficiently as possible, Simply does not perform a linear scan through the different reaction probabilities until a reaction _n_ has been identified. Instead, the reaction is chosen through a binary probability tree with a number of leaves that a) is a power of 2 and b) that is at least equal to _r_. As an example, for a system consisting of 5 reactions, the probability tree is as follows:
 
@@ -51,7 +54,32 @@ Excess leafs hereby carry a probability of 0. The use of a binary tree gives the
 
 ### Which reaction types is Simply capable of performing?
 
-Placeholder
+Simply distinguishes three types of species, denoted _simple_, _poly_, and _complex_. Hereby, a _simple_ species is a non-polymeric molecule, a _poly_ species is a linear polymer chain, and a _complex_ species is a polymer consisting of more than one chain. With these three types, the following reactions are possible:
+
+    Simple               ->  Simple
+    Simple               ->  Simple   +  Simple
+    Simple   +  Simple   ->  Simple
+    Simple   +  Simple   ->  Simple   +  Simple
+    Simple               ->  Poly
+    Simple   +  Simple   ->  Poly
+    Poly                 ->  Poly
+    Poly                 ->  Poly     +  Simple
+    Poly     +  Simple   ->  Poly
+    Poly     +  Simple   ->  Poly     +  Simple
+    Poly     +  Simple   ->  Poly     +  Poly
+    Poly     +  Poly     ->  Poly
+    Poly     +  Poly     ->  Poly     +  Poly
+    Poly     +  Poly     ->  Complex
+    Complex              ->  Poly
+    Complex              ->  Poly     +  Poly
+    Complex              ->  Complex
+    Complex              ->  Complex  +  Simple   
+    Complex              ->  Complex  +  Poly
+    Complex  +  Simple   ->  Complex
+    Complex  +  Poly     ->  Poly
+    Complex  +  Poly     ->  Complex
+    Complex  +  Complex  ->  Poly
+    Complex  +  Complex  ->  Complex
 
 ### How complexes are handled
 
