@@ -4,12 +4,12 @@ Simply's input files structure makes use of groups which contain all data. Each 
 
 The following group names are accepted by Simply:
 
-* `general` -- contains global options such as the particle count, maximum wall time, switches for certain functionality, etc.
-* `molecules` -- provides a list of all species used in the calculation
-* `reactions` -- provides a list of all reactions taking place in the calculation
-* `rates` -- provides a list of all reaction rate constants
-* `freevolume` -- contains data regarding the free volume of the system (used for calculating certain types of rate constants)
-* `enthalpies` -- provides a list of reaction enthalpies (used for simulating heat generation)
+* `general` -- used for global options such as the particle count, maximum wall time, switches for certain functionality, etc.
+* `molecules` -- used for specifying all molecular species used in the calculation
+* `reactions` -- used for specifying all reactions taking place in the calculation
+* `rates` -- used for specifying all reaction rate constants
+* `freevolume` -- used for specifying parameters used in calculating the free volume fraction of the system (necessary when calculating certain types of rate constants)
+* `enthalpies` -- used for specifying reaction enthalpies (for simulating heat generation)
 
 Names of species, reactions, and reaction rates must be unique. A reaction and a rate constant can, for example, not both be named _propagation_.
 
@@ -31,9 +31,9 @@ Available options are as follows:
 
     monomernames       A list of all species in the 'molecules' group that count as 
                        monomer and that is used to differentiate between monomer and 
-                       other 'simple' molecules. An addition reaction of a monomer to 
-                       a polymer will Simply consider to be propagation (=chain growth) 
-                       while the addition of nonmonomeric species (such as a RAFT agent) 
+                       other 'simple' molecules. An addition reaction of a monomer 
+                       to a polymer is interpreted as propagation (i.e. chain growth) 
+                       while the addition of non-monomeric species (e.g. a RAFT agent) 
                        is not. Multiple species must be separated with commas.
 
     seed               An integer that is used to seed the random number generator.
@@ -85,7 +85,7 @@ Available options are as follows:
                        the system will try to relax by cooling down (or heating up)
                        if a 'coolingrate' is specified. There is no default value.
 
-    coolingrate        The constant 'r' (float) in the formula dT*exp(-rt), which is used
+    coolingrate        The constant 'r' (float) in the formula dT*exp(-rt), used
                        to determine how fast a system relaxes to its base temperature.
                        There is no default value.
 
