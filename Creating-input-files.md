@@ -85,7 +85,7 @@ Available options are as follows:
                        the system will try to relax by cooling down (or heating up)
                        if a 'coolingrate' is specified. There is no default value.
 
-    coolingrate        The constant 'r' in the formula dT*exp(-rt), which is used
+    coolingrate        The constant 'r' (float) in the formula dT*exp(-rt), which is used
                        to determine how fast a system relaxes to its base temperature.
                        There is no default value.
 
@@ -94,18 +94,15 @@ Available options are as follows:
                        A 'coolingrate' must be specified when using this option.
                        There is no default value.
 
-    heatcapacity       A float that specifies tThe heat capacity of the system, in 
+    heatcapacity       A float that specifies the heat capacity of the system, in 
                        kJ/mol. This is used when simulating reaction heating.
 
-    longchainsupport   A flag which can be used to increase the maximum allowed
+    longchainsupport   A flag that can be used to increase the maximum allowed
                        chain length from 65,536 to 4,294,967,295. Allowed values
                        are 0 (= 65,536 max) and (= 4,294,967,295 max). The 
-                       default is 0. A value of 1 will cause Simply to use twice
-                       as much system memory.
+                       default is 0. Increasing the maximum allowed chain length
+                       will cause Simply to use twice as much system memory.
 
-    freevolume
-    recalcconversion   Two options which are internally controlled and should
-                       not be specified by the user.
 
 
 
