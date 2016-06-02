@@ -41,6 +41,13 @@ Available options are as follows:
                        change. There is no default; in absence of a specified value, a 
                        seed will be chosen at random (the process's PID will be used).
 
+    moments            A flag which can be used to control the calculation of the 
+                       moments of the distribution, the number-averaged and weight-
+                       averaged chain lengths, and polydispersity index. Allowed values
+                       are 0 and 1. The default is 0, meaning these parameters are not
+                       calculated unless needed for the calculation of rate constants.
+                       A value of 1 causes these parameters to be always calculated.
+
     syncmethod
     syncsimtime
     syncevents         Three keywords that are used to determine the how often 
@@ -86,6 +93,21 @@ Available options are as follows:
                        simulation (which may differ from the base temperature).
                        A 'coolingrate' must be specified when using this option.
                        There is no default value.
+
+    heatcapacity       A float that specifies tThe heat capacity of the system, in 
+                       kJ/mol. This is used when simulating reaction heating.
+
+    longchainsupport   A flag which can be used to increase the maximum allowed
+                       chain length from 65,536 to 4,294,967,295. Allowed values
+                       are 0 (= 65,536 max) and (= 4,294,967,295 max). The 
+                       default is 0. A value of 1 will cause Simply to use twice
+                       as much system memory.
+
+    freevolume
+    recalcconversion   Two options which are internally controlled and should
+                       not be specified by the user.
+
+
 
 
                        
