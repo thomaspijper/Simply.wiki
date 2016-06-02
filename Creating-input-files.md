@@ -47,8 +47,6 @@ Available options are as follows:
                        are 0 and 1. The default is 0, meaning these parameters are not
                        calculated unless needed for the calculation of rate constants.
                        A value of 1 causes these parameters to be always calculated.
-                       The calculation of these parameters gives a small increase in
-                       computational overhead.
 
     syncmethod
     syncsimtime
