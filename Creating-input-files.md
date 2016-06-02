@@ -13,6 +13,8 @@ The following group names are accepted by Simply:
 
 Names of species, reactions, and reaction rates must be unique. A reaction and a rate constant can, for example, not both be named _propagation_.
 
+Values may be given in normal or scientific notation.
+
 An overview of the input accepted for each group is presented below.
 
 
@@ -34,13 +36,29 @@ Available options are as follows:
                        while the addition of non-monomeric species (such as a RAFT agent) 
                        is not. Multiple species must be separated with commas.
 
-    seed               An integer that is used to seed the pseudorandom number generator. Changing the seed
-                       will cause the outcome of the simulation to change. There is no default; in absence
-                       of a specified value, a seed will be chosen at random (the process's PID will be used).
+    seed               An integer that is used to seed the pseudorandom number generator.
+                       Changing the seed will cause the result of the simulation to 
+                       change. There is no default; in absence of a specified value, a 
+                       seed will be chosen at random (the process's PID will be used).
 
     syncmethod
     syncsimtime
-    syncevents
+    syncevents         Three keywords that are used to determine the how often 
+                       synchronization takes place. During synchronization, particles
+                       are redistributed between the different processes (a cyber-
+                       equivalent of stirring) and output is written to screen and 
+                       files. 'syncmethod' can have one of two values: 'simtime'
+                       and 'events'. The default is 'simtime', which causes
+                       synchronization to take at a certain interval of simulated
+                       time (not wall time). 'events' causes synchronization to
+                       take places after a certain number of reaction events have
+                       taken place. 'synctime' is an integer that specifies the
+                       interval in seconds (default is 5). 'syncevents' is an
+                       integer that specified the interval in events (default is
+                       500000 or 5e+5).
+
+    
+                       
     
 
 ### Molecules group
