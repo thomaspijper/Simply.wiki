@@ -24,14 +24,15 @@ The general group accepts only options that are structured as follows:
 
 Available options are as follows:
 
-    particlecount      An integer that specifies the number of particles in the calculation. This option is 
-                       required and has no default.
+    particlecount      An integer that specifies the number of particles in the 
+                       calculation. This option is required and has no default.
 
-    monomernames       A list of all species in the 'molecules' group that count as monomer and that is used
-                       to differentiate between monomer and other 'simple' molecules. An addition reaction 
-                       of a monomer to a polymer will Simply consider to be propagation (=chain growth) while
-                       the addition of non-monomeric species (such as a RAFT agent) is not. Multiple species
-                       must be separated with commas.
+    monomernames       A list of all species in the 'molecules' group that count as 
+                       monomer and that is used to differentiate between monomer and 
+                       other 'simple' molecules. An addition reaction of a monomer to 
+                       a polymer will Simply consider to be propagation (=chain growth) 
+                       while the addition of non-monomeric species (such as a RAFT agent) 
+                       is not. Multiple species must be separated with commas.
 
     seed               An integer that is used to seed the pseudorandom number generator. Changing the seed
                        will cause the outcome of the simulation to change. There is no default; in absence
