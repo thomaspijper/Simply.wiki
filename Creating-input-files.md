@@ -103,15 +103,6 @@ Available options are as follows:
                        default is 0. Increasing the maximum allowed chain length
                        will cause Simply to use twice as much system memory.
 
-
-
-
-
-                       
-
-                       
-    
-
 ### Molecules group
 
 Placeholder
@@ -121,6 +112,10 @@ Placeholder
 Placeholder
 
 ### Rates group
+
+Placeholder
+
+### Freevolume group
 
 Placeholder
 
