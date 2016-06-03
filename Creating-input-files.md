@@ -94,8 +94,9 @@ Available options are as follows:
                        A 'coolingrate' must be specified when using this option.
                        There is no default value.
 
-    heatcapacity       A float that specifies the heat capacity of the system, in 
-                       kJ/mol. This is used when simulating reaction heating.
+    heatcapacity       A float that specifies the specific heat capacity of the
+                       system, in kJ/(mol K). This is used when simulating reaction 
+                       heating.
 
     longchainsupport   A flag that can be used to increase the maximum allowed
                        chain length from 65,536 to 4,294,967,295. Allowed values
