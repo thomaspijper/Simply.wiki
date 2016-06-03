@@ -1,5 +1,5 @@
 * [Home](https://github.com/thomaspijper/Simply/wiki)
-* [Theory and design](https://github.com/thomaspijper/Simply/wiki/Theory-and-design)
+* [Theory and implementation](https://github.com/thomaspijper/Simply/wiki/Theory-and-implementation)
 * [Setting up Simply](https://github.com/thomaspijper/Simply/wiki/Setting-up-Simply)
 * [Creating input files](https://github.com/thomaspijper/Simply/wiki/Creating-input-files)
 * [Running Simply](https://github.com/thomaspijper/Simply/wiki/Running-Simply)
