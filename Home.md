@@ -11,7 +11,7 @@ Simply can run on Linux as well as Windows.
 The simulation capabilities of Simply are as follows:
 * simulation of various types reactions between singles molecules (incl. monomeric species), polymers, and multi-chain polymer complexes;
 * simulation of various types of polymerization systems, such as bulk radical polymerization, RAFT, ATRP, etc.
-* either generalized or explicit treatment of the chain lengths of individual polymeric species;
+* explicit treatment of the chain lengths of individual polymeric species;
 * simulation of heating (by enthalpy of reaction) and cooling of the reaction mixture;
 * the ability for the user to specify rate constants that depend on additional variables, such as temperature, free volume, conversion, etc.
 
