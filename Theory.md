@@ -89,6 +89,6 @@ Placeholder
 
 Placeholder
 
-### Using Simply for other chemical processes
+### Heating and cooling
 
 Placeholder
