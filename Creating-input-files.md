@@ -94,8 +94,8 @@ Available options are as follows:
                        A 'coolingrate' must be specified when using this option.
                        There is no default value.
 
-    heatcapacity       A float that specifies the molar heat capacity of the
-                       system, in kJ/(mol K). This is used when simulating reaction 
+    heatcapacity       A float that specifies the specific heat capacity of the
+                       system, in kJ/(dm^3 K). This is used when simulating reaction 
                        heating.
 
     longchainsupport   A flag that can be used to increase the maximum allowed
