@@ -6,10 +6,6 @@ Placeholder
 
 Placeholder
 
-### Multicore capabilities
-
-Placeholder
-
 ### Output
 
 Placeholder
