@@ -1,4 +1,4 @@
-### How does Simply’s kinetic Monte Carlo method work?
+### Simply’s kinetic Monte Carlo method
 
 Simply starts with an analysis of all specified species, reactions, and rates constants. Based on the concentrations of species and specified rate constants, for each reaction the chemical rate is calculated. For a unimolecular reaction, the rate is simply:
 
@@ -52,7 +52,7 @@ In an effort to perform step 1 as efficiently as possible, Simply does not perfo
 
 Excess leafs hereby carry a probability of 0. The use of a binary tree gives the selection of a reaction a time complexity of only _O(log r)_ while a linear scan would have a time complexity of _O(r)_.
 
-### Which reaction types is Simply capable of performing?
+### Supported reaction types
 
 Simply distinguishes three types of species, denoted _simple_, _poly_, and _complex_. Hereby, a _simple_ species is a non-polymeric molecule, a _poly_ species is a linear polymer chain, and a _complex_ species is a polymer consisting of more than one chain. With these three types, the following reactions are possible:
 
