@@ -20,7 +20,7 @@ An overview of the input accepted for each group is presented below.
 
 ### General group
 
-The general group accepts only options that are structured as follows:
+The `general` group accepts only options that are structured as follows:
 
     <option>   <value>
 
@@ -106,7 +106,13 @@ Available options are as follows:
 
 ### Molecules group
 
-Placeholder
+Simply considers three types of species, denoted _simple_ for nonpolymeric molecules, _poly_ for polymeric molecules that consist of a single chain, and _complex_ for polymeric molecules that consist of multiple chains. All species that take part in the simulations should be specified in the `molecules` group. Each species should be denoted on a single line, structured as follows:
+
+    simple   <species_name>  <concentration>
+    poly     <species_name>
+    complex  <species_name>  <number_of_arms>
+
+Hereby, `species_name` is a unique name that may consist only of alphanumeric characters and a few special characters (such as the underscore). For _simple_ species, `concentration` is an optional float that specifies the initial concentration of the species, in mol/L. When not given, the initial concentration of the corresponding species set as 0. For _poly_ and _complex_ species, the initial concentration is always 0. Finally, `number_of_arms` specifies the number of polymeric chains that the complex consists of. 
 
 ### Reactions group
 
