@@ -1,3 +1,11 @@
+### How can I choose a suitable system size?
+
+Placeholder
+
+### What are the optimal system size, synchronization interval, and degree of parallelization?
+
+Placeholder
+
 ### Is Simply capable of simulating other chemical processes?
 
 Placeholder
