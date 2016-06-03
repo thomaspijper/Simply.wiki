@@ -1,15 +1,15 @@
-### How can I choose a suitable system size?
+**How can I choose a suitable system size?**
 
 Placeholder
 
-### What are the optimal system size, synchronization interval, and degree of parallelization?
+**What are the optimal system size, synchronization interval, and degree of parallelization?**
 
 Placeholder
 
-### Is Simply capable of simulating other chemical processes?
+**Is Simply capable of simulating other chemical processes?**
 
 Placeholder
 
-### Will Simply run on UNIX-based systems other than Linux?
+**Will Simply run on UNIX-based systems other than Linux?**
 
 Placeholder
