@@ -41,7 +41,7 @@ Available options are as follows:
                        change. There is no default; in absence of a specified value, a 
                        seed will be chosen at random (the process's PID will be used).
 
-    moments            A flag which can be used to control the calculation of the 
+    calcdist           A flag which can be used to control the calculation of the 
                        moments of the distribution, the number-averaged and weight-
                        averaged chain lengths, and polydispersity index. Allowed values
                        are 0 and 1. The default is 0, meaning these parameters are not
