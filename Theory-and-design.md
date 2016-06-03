@@ -91,7 +91,7 @@ Placeholder
 
 ### Heating and cooling
 
-Simply is able to simulate heating of the reaction system by reaction exotherms. For this, the user should provide the enthalpy of reaction for any of the specified reactions together with the specific heat capacity of the system. Heating is then simulated by using the following formula:
+Simply is able to simulate heating of the system by reaction heat. For this, the user should provide the enthalpy of reaction for any of the reactions specified, as well as the specific heat capacity of the system. Heating is simulated by using the following formula:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula9.png)
 
@@ -100,6 +100,8 @@ Cooling of the system can also be simulated. For this, the following exponential
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula10.png)
 
 Here, the constant _r_ (the cooling rate in 1/s) should be specified by the user. The time step used is the one calculated above in step 3) of the Monte Carlo algorithm.
+
+Note: it is not possible for the user to define a temperature gradient.
 
 ### Parallelization of simulations
 
