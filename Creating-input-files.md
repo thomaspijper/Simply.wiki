@@ -112,7 +112,7 @@ Simply considers three types of species, denoted _simple_ for nonpolymeric molec
     poly     <species_name>
     complex  <species_name>  <number_of_arms>
 
-Hereby, `species_name` is a unique name that may consist only of alphanumeric characters and a few special characters (such as the underscore). For _simple_ species, `concentration` is an optional float that specifies the initial concentration of the species, in mol/L. When not given, the initial concentration of the corresponding species set as 0. For _poly_ and _complex_ species, the initial concentration is always 0. Finally, `number_of_arms` specifies the number of polymeric chains that the complex consists of. 
+Hereby, `species_name` is a unique name that may consist only of alphanumeric characters and a few special characters (such as the underscore). For _simple_ species, `concentration` is an optional float that specifies the initial concentration of the species, in mol/L. When not given, the initial concentration of the corresponding species set as 0. For _poly_ and _complex_ species, the initial concentration is always 0. Finally, `number_of_arms` is an integer that specifies the number of polymeric chains that the complex consists of. 
 
 ### Reactions group
 
