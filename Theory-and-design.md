@@ -92,3 +92,7 @@ Placeholder
 ### Heating and cooling
 
 Placeholder
+
+### Parallelization of simulations
+
+Placeholder
