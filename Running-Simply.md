@@ -1,8 +1,12 @@
-### Compiling Simply
+### Using the generator program
 
 Placeholder
 
-### Available Command line options
+### Compiling the simulator program
+
+Placeholder
+
+### Using the simulator program
 
 Placeholder
 
