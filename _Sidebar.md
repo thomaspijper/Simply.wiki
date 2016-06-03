@@ -5,3 +5,4 @@
 * [Running Simply](https://github.com/thomaspijper/Simply/wiki/Running-Simply)
 * [Frequently asked questions](https://github.com/thomaspijper/Simply/wiki/Frequently-asked-questions)
 * [Troubleshooting](https://github.com/thomaspijper/Simply/wiki/Troubleshooting)
+* [Release notes](https://github.com/thomaspijper/Simply/wiki/Release-notes)
