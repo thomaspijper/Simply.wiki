@@ -3,4 +3,5 @@
 * [Setting up Simply](https://github.com/thomaspijper/Simply/wiki/Setting-up-Simply)
 * [Creating input files](https://github.com/thomaspijper/Simply/wiki/Creating-input-files)
 * [Running Simply](https://github.com/thomaspijper/Simply/wiki/Running-Simply)
+* [Frequenty asked questions](https://github.com/thomaspijper/Simply/wiki/Frequenty-asked-questions)
 * [Troubleshooting](https://github.com/thomaspijper/Simply/wiki/Troubleshooting)
