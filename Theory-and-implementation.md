@@ -107,7 +107,7 @@ It is also possible to simulate the autoacceleration effect is through to the fo
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula15.png)
 
-which calculates the rate constant based on six empirically derived parameters as well as the conversion _X_. Here, _kc_ is the 'chemical' rate constant which is either a fixed value or calculated from Arrhenius parameters, as described above.
+which calculates the rate constant based on six empirically derived parameters as well as the conversion _X_ and (optionally) the temperature _T_. Here, _kc_ is the 'chemical' rate constant which is either a fixed value or calculated from Arrhenius parameters, as described above.
 
 Note: rate constants should always have a unit of 1/s for unimolecular reactions, and L/(mol s) for bimolecular reactions.
 
