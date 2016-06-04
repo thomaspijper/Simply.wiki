@@ -129,4 +129,4 @@ Note: it is not possible for the user to define a temperature gradient.
 
 ### Parallelization of simulations
 
-Placeholder
+Simply's parallelization scheme makes use of the MPI protocol. When the simulation is initialized, the particles of each species are equally divided among the participating nodes and all reaction rates are adjusted accordingly (to account for the reaction volume being divided up). Each nodes then runs individually until the user-defined synchronization interval has elapsed. At that point, each node packages its data (particle counts, chain lengths, simulation time, simulation temperature, etc.) and communicates this to all other nodes. Again, all nodes then take a part of each species particle count and continue the simulation until the next synchronization point. It should be noted that during this 'mixing' action, the simulation time and temperature are also averaged. In addition, the number of reacted monomer is compared with the sum of all chain lengths to ensure the consistency of the simulation.
