@@ -133,9 +133,12 @@ Parallelization is achieved by splitting up the simulated system in multiple sma
 
 * When the simulation is initialized, the particles of each species are equally divided among the participating nodes. Reaction rates are adjusted accordingly to account for the reaction volume being divided up.
 * Each node runs individually until the user-defined synchronization interval has elapsed.
-* At synchronization, each node packages its data (particle counts, chain lengths, simulation time, simulation temperature, etc.)
-*  The package is communicated to all other nodes, thus providing each node with the full simulation state.
+* At synchronization, each node packages its data (particle counts, chain lengths, simulation time, simulation temperature, etc.).
+* The package is communicated to all other nodes, thus providing each node with the full simulation state.
 * All nodes take a part of each species particle count. Simulation time and temperature are averaged.
-* Each node recalculates the probability tree and continues it simulation until the next synchronization point.
+* All nodes recalculate their probability tree.
+* Each node continues it simulation until the next synchronization point.
 
-Before and after synchronization the number of reacted monomer is compared with the sum of all chain lengths to ensure the consistency of the simulation.
+Before and after synchronization, the amount of reacted monomer is compared with the sum of all chain lengths to ensure the consistency of the simulation.
+
+Because each node will simulate a small part of the system, with regular 'mixing' between nodes, a simulation executed on a single node will provide different results than the same simulation run on multiple nodes. For simulations executed on a large number of nodes, regular synchronization is required to obtain more accurate results, i.e. results that are closer to those that would be obtained with a single node. More accurate results could of course also be obtained by increasing the total particle count of the system, but the accompanying increase in computation cost would then defeat the purpose of parallelization. As such, in order to obtain accurate results, a balance between particle count, number of nodes, and synchronization interval will have to be found. The [paper by Barner-Kowollik and co-workers](https://www.cse.unsw.edu.au/~chak/project/polysim/) provides some good pointers on this. Note: on SMP systems, the synchronization step is expected to contribute significantly less to the calculation time compared to systems on which nodes do not share their memory.
