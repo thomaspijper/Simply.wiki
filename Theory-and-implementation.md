@@ -129,4 +129,13 @@ Note: it is not possible for the user to define a temperature gradient.
 
 ### Parallelization of simulations
 
-Simply's parallelization scheme makes use of the MPI protocol. When the simulation is initialized, the particles of each species are equally divided among the participating nodes and all reaction rates are adjusted accordingly (to account for the reaction volume being divided up). Each nodes then runs individually until the user-defined synchronization interval has elapsed. At that point, each node packages its data (particle counts, chain lengths, simulation time, simulation temperature, etc.) and communicates this to all other nodes. Again, all nodes then take a part of each species particle count and continue the simulation until the next synchronization point. It should be noted that during this 'mixing' action, the simulation time and temperature are also averaged. In addition, the number of reacted monomer is compared with the sum of all chain lengths to ensure the consistency of the simulation.
+Parallelization is achieved by splitting up the simulated system in multiple smaller systems, which are synchronized ('mixed') at user-defined intervals. A simulation is structured as follows:
+
+* When the simulation is initialized, the particles of each species are equally divided among the participating nodes. Reaction rates are adjusted accordingly to account for the reaction volume being divided up.
+* Each node runs individually until the user-defined synchronization interval has elapsed.
+* At synchronization, each node packages its data (particle counts, chain lengths, simulation time, simulation temperature, etc.)
+*  The package is communicated to all other nodes, thus providing each node with the full simulation state.
+* All nodes take a part of each species particle count. Simulation time and temperature are averaged.
+* Each node recalculates the probability tree and continues it simulation until the next synchronization point.
+
+Before and after synchronization the number of reacted monomer is compared with the sum of all chain lengths to ensure the consistency of the simulation.
