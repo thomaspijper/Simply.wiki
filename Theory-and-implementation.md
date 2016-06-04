@@ -117,6 +117,8 @@ Simply is able to simulate heating of the system by reaction heat. For this, the
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula9.png)
 
+where _deltaHr_ is the enthalpy of reaction (in kJ/mol), _C_ is the specific heat capacity (in J/(K L)), _NA_ is the Avogadro constant, and _V_ is the volume of the system (in L).
+
 Cooling of the system can also be simulated. For this, the following exponential decay formula is used:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula10.png)
