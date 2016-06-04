@@ -81,23 +81,19 @@ Simply distinguishes three types of species, denoted _simple_, _poly_, and _comp
     Complex  +  Complex  ->  Poly
     Complex  +  Complex  ->  Complex
 
-### How complexes are handled
-
-Placeholder
-
 ### Rate constants
 
-Various types of rate constants can be specified by the user. The most straightforward is to specify a single value. In addition, the rate constants can be specified in terms of the Arrhenius parameters _Ea_ (the activation energy, in kJ/mol) and A (the pre-exponential factor, in either 1/s or L/(mol s) depending on the reaction). The rate constant is then calculated according to the Arrhenius equation:
+Various types of rate constants can be specified by the user. The most straightforward is to specify a single, constant value or to specify the rate constant in terms of the Arrhenius parameters _Ea_ (the activation energy, in kJ/mol) and A (the pre-exponential factor, in either 1/s or L/(mol s) depending on the reaction). In the latter case, the rate constant is calculated according to the Arrhenius equation:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula11.png)
 
 Here, _R_ is the gas constant (in J / (mol K)) and T is the temperature (in K).
 
-It is also possible to specify rate constants that take into account the autoacceleration effect (commonly referred to as the gel effect) that is observed for many bulk polymerizations. One such rate constant implemented in Simply is of the form:
+It is also possible to specify rate constants that take into account the autoacceleration effect (commonly referred to as the gel effect or Trommsdorff effect) that is observed with bulk polymerizations. One such rate constant implemented in Simply is of the form:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula12.png)
 
-where _kc_ and _kd_ are the 'chemical' and 'diffusion' contributions to the rate constant _k_, respectively. The former is hereby either a single value or calculated from Arrhenius parameters, as described above. The latter is calculated as follows:
+where _kc_ and _kd_ are the 'chemical' and 'diffusion' contributions to the rate constant _k_, respectively. The former is hereby either a fixed value or calculated from Arrhenius parameters, as described above. The latter is calculated as follows:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula13.png)
 
@@ -107,11 +103,11 @@ where _kd,0_ is a constant value (in either 1/s or L/(mol s) depending on the re
 
 Here, _vf,0_ is a constant, _alpha_ is the volume expansion coefficient (in 1/K), _T_ is the temperature (in K), _Tg_ is the glass transition temperature (in K), and _x_ is the conversion (which ranges from 0 to 1). Subscripts _M_ and _P_ refer to monomer and polymer, respectively.
 
-A different approach to simulate the autoacceleration effect is through to the following formula present in Simply:
+It is also possible to simulate the autoacceleration effect is through to the following formula:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula15.png)
 
-which calculates the rate constant based on 6 empirically derived parameters as well as the conversion _X_. Here, _kc_ is the 'chemical' rate constant which is either a single value or calculated from Arrhenius parameters, as described above. 
+which calculates the rate constant based on six empirically derived parameters as well as the conversion _X_. Here, _kc_ is the 'chemical' rate constant which is either a fixed value or calculated from Arrhenius parameters, as described above.
 
 Note: rate constants should always have a unit of 1/s for unimolecular reactions, and L/(mol s) for bimolecular reactions.
 
