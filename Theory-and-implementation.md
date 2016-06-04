@@ -87,7 +87,27 @@ Placeholder
 
 ### Rate constants
 
-Placeholder
+Various types of rate constants can be specified by the user. The most straightforward is to specify a single value. In addition, the rate constants can be specified in terms of the Arrhenius parameters _Ea_ (the activation energy, in kJ/mol) and A (the pre-exponential factor, in either 1/s or L/(mol s) depending on the reaction). The rate constant is then calculated according to the Arrhenius equation:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula11.png)
+
+Specifying the rate constant in this way allows one to more easily test the effect of temperature on the outcome of the simulation.
+
+In addition, it is possible to specify rate constants that take into account the autoacceleration effect (commonly referred to as the gel effect) that is observed for many bulk polymerizations. One such rate constant is of the form:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula12.png)
+
+where _k_c_ and _k_d_ are the 'chemical' and 'diffusion' contributions to the rate constant, respectively. The former hereby is either a single value or calculated from Arrhenius parameters, as described above. The latter is calculated as follows:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula13.png)
+
+where _k_d,0_ is a constant value (in either 1/s or L/(mol s) depending on the reaction), _Xn_ is the number average chain length, _v_f_ is the fractional free volume, and _A_ and _B_ are additional parameters. The fractional free volume v_f_ is calculated as follows:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula14.png)
+
+Here, v_f,0 is a constant, _alpha_ is the volume expansion coefficient, _T_ is the temperature, _T_g_ is the glass transition temperature, and _x_ is the conversion (which ranges from 0 to 1). Subscripts _M_ and _P_ refer to monomer and polymer, respectively.
+
+Note: rate constants should always have a unit of 1/s for unimolecular reactions, and L/(mol s) for bimolecular reactions.
 
 ### Heating and cooling
 
