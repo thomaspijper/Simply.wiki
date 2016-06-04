@@ -97,21 +97,21 @@ It is also possible to specify rate constants that take into account the autoacc
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula12.png)
 
-where _k_c_ and _k_d_ are the 'chemical' and 'diffusion' contributions to the rate constant, respectively. The former is hereby either a single value or calculated from Arrhenius parameters, as described above. The latter is calculated as follows:
+where _kc_ and _kd_ are the 'chemical' and 'diffusion' contributions to the rate constant _k_, respectively. The former is hereby either a single value or calculated from Arrhenius parameters, as described above. The latter is calculated as follows:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula13.png)
 
-where _k_d,0_ is a constant value (in either 1/s or L/(mol s) depending on the reaction), _Xn_ is the number average chain length, _v_f_ is the fractional free volume, and _A_ and _B_ are additional parameters. The fractional free volume v_f_ is calculated as follows:
+where _kd,0_ is a constant value (in either 1/s or L/(mol s) depending on the reaction), _Xn_ is the number average chain length, _vf_ is the fractional free volume, and _A_ and _B_ are additional parameters. The fractional free volume _vf_ is calculated as follows:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula14.png)
 
-Here, _v_f,0_ is a constant, _alpha_ is the volume expansion coefficient (in 1/K), _T_ is the temperature (in K), _T_g_ is the glass transition temperature (in K), and _x_ is the conversion (which ranges from 0 to 1). Subscripts _M_ and _P_ refer to monomer and polymer, respectively.
+Here, _vf,0_ is a constant, _alpha_ is the volume expansion coefficient (in 1/K), _T_ is the temperature (in K), _Tg_ is the glass transition temperature (in K), and _x_ is the conversion (which ranges from 0 to 1). Subscripts _M_ and _P_ refer to monomer and polymer, respectively.
 
 A different approach to simulate the autoacceleration effect is through to the following formula present in Simply:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula15.png)
 
-which calculates the rate constant based on 6 empirically derived parameters as well as the conversion _X_. Here, _k_c_ is the 'chemical' rate constant which is either a single value or calculated from Arrhenius parameters, as described above. 
+which calculates the rate constant based on 6 empirically derived parameters as well as the conversion _X_. Here, _kc_ is the 'chemical' rate constant which is either a single value or calculated from Arrhenius parameters, as described above. 
 
 Note: rate constants should always have a unit of 1/s for unimolecular reactions, and L/(mol s) for bimolecular reactions.
 
