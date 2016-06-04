@@ -6,6 +6,10 @@ Placeholder
 
 Placeholder
 
+**How can I simulate reactions involving more than two reactants or products?**
+
+Placeholder
+
 **Is Simply capable of simulating other chemical processes?**
 
 Placeholder
