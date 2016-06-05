@@ -14,6 +14,14 @@ Placeholder
 
 Placeholder
 
+**Does Simply benefit from Hyper-threading?**
+
+Placeholder
+
+**Can I compile Simply as a 32-bit application instead a 64-bit one?**
+
+Placeholder
+
 **Will Simply run on UNIX-based systems other than Linux?**
 
 Placeholder
