@@ -127,7 +127,7 @@ Here, `<reaction_name>` is the unique name of the reaction process, `<rate_const
 
 ### Rates group
 
-The rates group is used to specify the rate constants of the reactions specified in the _reactions_ group. Depending on what kind of rate constant is specified, input should be of one of the following forms:
+The rates group is used to specify the rate constants of the reactions specified in the _reactions_ group. Depending on what kind of rate constant is specified (see the part of the wiki on Theory), input should be of one of the following forms:
 
     <rate_name>  f    <value>
     <rate_name>  a    <A>  <Ea>
@@ -138,10 +138,30 @@ The rates group is used to specify the rate constants of the reactions specified
 
 Here, the second item in the line specifies what type of rate constant is specified. The following types are available:
 
-* Type `k`: specifies a fixed value. `<value>` should be in either 1/s or L / (mol s), depending on the reaction order.
-* Type `a`: specifies a rate constant with Arrhenius parameters. `<A>` is the pre-exponential factor and should be in either 1/s or L / (mol s), depending on the reaction order. <Ea> is the activation energy, in kJ/mol. The rate constant is calculated as follows:
+* Type `k` specifies a fixed value. `<value>` should be in either 1/s or L / (mol s), depending on the reaction order.
+* Type `a` specifies a rate constant with Arrhenius parameters. `<A>` is the pre-exponential factor and should be in either 1/s or L / (mol s), depending on the reaction order. <Ea> is the activation energy, in kJ/mol. The rate constant is calculated as follows:
+    
+    ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula11.png)
 
+* Type `fps` specifies a rate constant that consists of a 'chemical' part and a 'diffusion' part according to the formula:
+    
+    ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula12.png)
+    
+    with the 'diffusion' part being calculated as follows:
+    
+    ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula13.png)
+    
+    `<value>` is a fixed value for _kc_ that should be in either 1/s or L / (mol s), depending on the reaction order. `<kd,0>` is value fo _kd,0_, also in either 1/s or L / (mol s). `<A>` and `<B>` are the values for parameters _A_ and _B_. The use of this type of rate constant also requires the user to specify parameters used to calculate the fractional free volume (see the _freevolume_  group).
 
+* Type `aps` is identical to type `fps`, except for the 'chemical' part of the rate constant (_kc_) which is defined in terms of Arrhenius parameters.
+
+* Type `fd` consists of a fixed value for _kc_ multiplied by a six-parameter exponential decay function:
+    
+    ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula15.png)
+    
+    Hereby, values of <d*> correspond to the six parameters used in this function.
+
+* Type `ad` is identical to type `fd`, except for the 'chemical' part of the rate constant (_kc_) which is defined in terms of Arrhenius parameters.
 
 ### Freevolume group
 
