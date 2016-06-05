@@ -1,6 +1,6 @@
 **How can I choose a suitable system size (particle count)?**
 
-That is probably the most often asked question in kinetic Monte Carlo simulations. My advice is to observe the least occurring reactions and least numerous species. If these are not significantly affected by an increase in system size, you likely have chosen a size large enough to lead to accurate results.
+That is probably the most often asked question in kinetic Monte Carlo simulations. My advice is to observe the least occurring reactions and least numerous species. If these are not significantly affected by an increase in system size, you _likely_ have chosen a size large enough to lead to accurate results.
 
 **What is the optimal synchronization interval?**
 
