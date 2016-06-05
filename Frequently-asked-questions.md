@@ -25,16 +25,16 @@ A reaction with three reactants takes more effort though. In reality, trimolecul
 
 **Is Simply capable of simulating other chemical processes?**
 
-Simply does not exclusively have to be used for simulating polymerizations. However, you will always need to specify one or more species as monomer. This does not affect results though as this information is only used for the monomer audit. In addition, the monomer audit will likely give false feedback, which can be safely ignored.
+Simply does not exclusively have to be used for simulating polymerizations. However, you will always need to specify one or more species as monomer. This does not affect results though as this information is only used for the monomer audit. During simulation, the monomer audit will likely give false feedback, but this can be safely ignored.
 
 **Does Simply benefit from Hyper-threading?**
 
 It is reported that Simply benefits from Hyper-threading, though the exact speed-up depends on your processor type.
 
-**Can I compile Simply as a 32-bit application instead a 64-bit one?**
+**Can I compile Simply as a 32-bit application instead of a 64-bit one?**
 
-Altough I do not support it, it will likely work. However, the explicit storage of chain lengths typically requires a large amount of memory, so you may run into memory limitation problems quite quickly.
+Although I do not support it, compiling the simulator program as 32-bit will likely work. However, the explicit storage of chain lengths typically requires a large amount of memory, so you may run into memory limitation problems quite quickly.
 
 **Will Simply run on UNIX-based systems other than Linux?**
 
-I expect Simply to run on BSD systems as well but have never tried. Let me know if you have tested this, will you?
+I expect Simply to run on BSD and OS X systems as well but have never tried. Please let me know if you have tested this.
