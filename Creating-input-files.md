@@ -188,11 +188,12 @@ Available parameters are:
     alphap     The volume expansion coefficient of the system at
                complete conversion, in 1/K.
 
+All of these parameters should be specified as none of them has a default value.
 
 ### Enthalpies group
 
-The `enthalpies` group is used to define enthalpies of reaction of reactions specified in the _reactions_ group. Input for this group should be of the following form:
+The `enthalpies` group is used to define enthalpies of reaction for reactions specified in the _reactions_ group. Input for this group should be of the following form:
 
     <reaction_name>  <value>
 
-where `<reaction_name>` is the name of the reaction as defined in the _reactions_ group and `<value>` is the enthalpy of reaction for this reaction, in kJ/mol.
+where `<reaction_name>` is the name of the reaction as defined in the _reactions_ group and `<value>` is the enthalpy of reaction for this reaction, in kJ/mol. If a specified reaction is not named in this group, its enthalpy of reaction is assumed to be 0.
