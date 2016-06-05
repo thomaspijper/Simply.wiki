@@ -18,4 +18,6 @@ Using Simply on Windows systems (Windows 7 or newer) requires the following soft
 * Python 2.7 (or newer) or 3.5 (or newer). Simply has been tested with Python 2.7.11 and 3.5.1, but older versions of the 2.x and 3.x branches may work as well. Python can be obtained from [here](https://www.python.org/downloads/).
 * An MPI implementation. For Windows, the only MPI implementation I can recommend is Microsoft's. MS-MPI v7 can be obtained from the [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=49926). Both packages, _MSMpiSetup.exe_ and _msmpisdk.msi_, should be installed.
 
+With the above installed, copy the file `Makefile-MSVC` in `.\simulator\Makefiles\` to `.\simulator\` and rename the file to `Makefile`.
+
 In theory, it should be possible to use MinGW-w64 as a compiler as well. However, setting this up takes some more effort as linking applications to MS-MPI with MinGW-w64 is far from straightforward. I've never attempted to do this myself. I do know that some (outdated?) instructions on how to achieve this float around on the Internet, so if you're interested you may have look at these.
