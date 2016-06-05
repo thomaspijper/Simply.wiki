@@ -4,22 +4,24 @@ That is probably the most often asked question in kinetic Monte Carlo simulation
 
 **What is the optimal synchronization interval?**
 
-First, it is important to restate that synchronization is also the time at which output is written to the output files. So, if you would like to observe evolution of your simulated system in detail, you should set the synchronization interval small.
+First, it is important to restate that synchronization is also the time at which output is written to the output files. So, if you would like to observe the evolution of your system in detail, you should set the synchronization interval small.
 
-For nodes which make use of the same system memory (SMP systems), I expect the overhead of the synchronization step to be rather small, so a small sync interval should not impair computational speed here. Frequent synchronization will make results more accurate, so for such systems it might be better to sync often. However, for nodes which do not share memory (such as those that communicate over InfiniBand), I expect the overhead to be larger, especially with large particle counts. For such system, excessive synchronization may have a detrimental on computational speed. I advice you to test with your particular system. In addition, the [paper by Barner-Kowollik and co-workers](https://www.cse.unsw.edu.au/~chak/project/polysim/) (which describes the design of paraPolySim, on which this project is based) provides some good pointers on this. 
+For nodes which make use of the same system memory (SMP systems), I expect the overhead of the synchronization step to be rather small, so a small sync interval should not impair computational speed significantly here. Frequent synchronization will make results more accurate, so for these systems it might be better to sync often. However, for nodes which do not share memory (such as those that communicate over InfiniBand), I expect the overhead to be larger, especially with large particle counts. For such systems, excessive synchronization may have a detrimental on computational speed. I advice you to perform some tests with your particular system. In addition, the [paper by Barner-Kowollik and co-workers](https://www.cse.unsw.edu.au/~chak/project/polysim/) (which describes the design of paraPolySim, on which this project is based) provides some good pointers on this. 
 
 **How can I simulate reactions involving more than two reactants or products?**
 
-I think you can if you split the reaction up in two reactions and use an intermediate species with an extremely short lifetime. For example, a reaction of the type:
+Simulating a reaction that gives three products is easily done by splitting the reaction up in two reactions and using an intermediate species with an extremely short lifetime. 
 
-    <reactant1>  +  <reactant2>  +  <reactant3>  ->  <product1>  +  <product2>
+    <reactant1>  +  <reactant2>  ->  <product1>  +  <product2>  +  <product3>
 
-can perhaps be written as:
+can be written as:
 
     <reactant1>  +  <reactant2>  ->  <product1>  +  <productX>
-    <reactant3>  +  <productX>   ->  <product2>
+    <productX>                   ->  <product2>  +  <product3>
 
-whereby the second reaction has an very high reaction rate. You will need to make sure the rate constant of the first reaction is adjusted accordingly and has the correct unit.
+whereby the second reaction has a very high reaction rate (causing the intermediary _productX_ to be used up immediately after formation).
+
+A reaction with three reactants takes more effort though. In reality, trimolecular reaction are very rare, so you should be able to write up any such reaction as two separate bimolecular reactions. However, adjusting the rate constants accordingly is, I believe, complicated.
 
 **Is Simply capable of simulating other chemical processes?**
 
