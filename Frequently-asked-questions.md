@@ -33,7 +33,7 @@ It is reported that Simply benefits from Hyper-threading, though the exact speed
 
 **Can I compile Simply as a 32-bit application instead a 64-bit one?**
 
-Though I do not support it, it will likely work. However, the explicit storage of chain lengths typically requires a large amount of memory, so you may run into memory limitation problems quite quickly.
+Altough I do not support it, it will likely work. However, the explicit storage of chain lengths typically requires a large amount of memory, so you may run into memory limitation problems quite quickly.
 
 **Will Simply run on UNIX-based systems other than Linux?**
 
