@@ -1,6 +1,6 @@
 ### Input structure
 
-Simply's input files structure makes use of groups which contain all data. Each group starts with a line that states `begin <groupname>` and ends with a line that states `end <groupname>`. In between these lines, the rules for data layout are very strict. Outside of groups, the user can write whatever they want as these lines are ignored. Lines of data can contain only alphanumerical characters as well as a few special characters such as the underscore. Words/values may be separated by any number of spaces and/or tabs.
+Simply's input files structure makes use of groups which contain all data. Each group starts with a line that states `begin <groupname>` and ends with a line that states `end <groupname>`. In between these lines, the rules for input layout are very strict -- not even a blank line is allowed. Outside of groups, the user can write whatever they want as these lines are ignored. Lines of data can contain only alphanumerical characters as well as a few special characters such as the underscore. Words/values may be separated by any number of spaces and/or tabs.
 
 The following group names are accepted by Simply:
 
@@ -112,15 +112,36 @@ Simply considers three types of species, denoted _simple_ for nonpolymeric molec
     poly     <species_name>
     complex  <species_name>  <number_of_arms>
 
-Hereby, `species_name` is a unique name that may consist only of alphanumeric characters and a few special characters (such as the underscore). For _simple_ species, `concentration` is an optional float that specifies the initial concentration of the species, in mol/L. When not given, the initial concentration of the corresponding species set as 0. For _poly_ and _complex_ species, the initial concentration is always 0. Finally, `number_of_arms` is an integer that specifies the number of polymeric chains that the complex consists of. 
+Hereby, `<species_name>` is a unique name that may consist only of alphanumeric characters and a few special characters (such as the underscore). For _simple_ species, `<concentration>` is an optional float that specifies the initial concentration of the species, in mol/L. When not given, the initial concentration of the corresponding species set as 0. For _poly_ and _complex_ species, the initial concentration is always 0. Finally, `<number_of_arms>` is an integer that specifies the number of polymeric chains that the complex consists of. 
 
 ### Reactions group
 
-Placeholder
+The reactions groups is used to specify all chemical processes. Each line describes a single process and should be of one of the following forms:
+
+    <reaction_name>  <rate_name>  =  <reactant1>                  ->  <product1>
+    <reaction_name>  <rate_name>  =  <reactant1>  +  <reactant2>  ->  <product1>
+    <reaction_name>  <rate_name>  =  <reactant1>                  ->  <product1>  +  <product2>
+    <reaction_name>  <rate_name>  =  <reactant1>  +  <reactant2>  ->  <product1>  +  <product2>
+
+Here, `<reaction_name>` is the unique name of the reaction process, `<rate_constant>` is a rate constant defined in the _rates_ group, and reactants and products are species described in the _molecules_  group. The `=`, `+`, and `->` signs should be used verbatim and are used to interpret the line correctly (as well as make it more readable to the user). As noted earlier, any number of spaces or tabs may be used to separate these names and signs. A line may not contain more than two reactants and/or products.
 
 ### Rates group
 
-Placeholder
+The rates group is used to specify the rate constants of the reactions specified in the _reactions_ group. Depending on what kind of rate constant is specified, input should be of one of the following forms:
+
+    <rate_name>  f    <value>
+    <rate_name>  a    <A>  <Ea>
+    <rate_name>  fps  <value>  <kd,0>  <A>  <B>
+    <rate_name>  aps  <A>  <Ea>  <kd,0>  <A>  <B>
+    <rate_name>  fd   <value>  <d1>  <d2>  <d3>  <d4>  <d5>  <d6>
+    <rate_name>  ad   <A>  <Ea>  <d1>  <d2>  <d3>  <d4>  <d5>  <d6>
+
+Here, the second item in the line specifies what type of rate constant is specified. The following types are available:
+
+* Type `k`: specifies a fixed value. `<value>` should be in either 1/s or L / (mol s), depending on the reaction order.
+* Type `a`: specifies a rate constant with Arrhenius parameters. `<A>` is the pre-exponential factor and should be in either 1/s or L / (mol s), depending on the reaction order. <Ea> is the activation energy, in kJ/mol. The rate constant is calculated as follows:
+
+
 
 ### Freevolume group
 
