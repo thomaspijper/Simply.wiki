@@ -161,7 +161,7 @@ Here, the second item in the line specifies what type of rate constant is specif
     
     Hereby, values of <d*> correspond to the six parameters used in this function.
 
-* Type `ad` is identical to type `fd`, except for the 'chemical' part of the rate constant (_kc_) which is defined in terms of Arrhenius parameters.
+* Type `ad` is identical to type `fd`, except for the rate constant being defined in terms of Arrhenius parameters.
 
 ### Freevolume group
 
