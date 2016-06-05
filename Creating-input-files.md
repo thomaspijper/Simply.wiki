@@ -116,18 +116,18 @@ Hereby, `<species_name>` is a unique name that may consist only of alphanumeric 
 
 ### Reactions group
 
-The reactions groups is used to specify all chemical processes. Each line describes a single process and should be of one of the following forms:
+The `reactions` groups is used to specify all chemical processes. Each line describes a single process and should be of one of the following forms:
 
     <reaction_name>  <rate_name>  =  <reactant1>                  ->  <product1>
     <reaction_name>  <rate_name>  =  <reactant1>  +  <reactant2>  ->  <product1>
     <reaction_name>  <rate_name>  =  <reactant1>                  ->  <product1>  +  <product2>
     <reaction_name>  <rate_name>  =  <reactant1>  +  <reactant2>  ->  <product1>  +  <product2>
 
-Here, `<reaction_name>` is the unique name of the reaction process, `<rate_constant>` is a rate constant defined in the _rates_ group, and reactants and products are species described in the _molecules_  group. The `=`, `+`, and `->` signs should be used verbatim and are used to interpret the line correctly (as well as make it more readable to the user). As noted earlier, any number of spaces or tabs may be used to separate these names and signs. A line may not contain more than two reactants and/or products.
+Here, `<reaction_name>` is the unique name of the reaction, `<rate_constant>` is a rate constant defined in the _rates_ group, and reactants and products are species described in the _molecules_  group. The `=`, `+`, and `->` signs should be used verbatim and are used to interpret the line correctly (as well as make it more readable to the user). As noted earlier, any number of spaces or tabs may be used to separate these names and signs. A line may not contain more than two reactants and/or products.
 
 ### Rates group
 
-The rates group is used to specify the rate constants of the reactions specified in the _reactions_ group. Depending on what kind of rate constant is specified (see the part of the wiki on Theory), input should be of one of the following forms:
+The `rates` group is used to specify the rate constants of the reactions specified in the _reactions_ group. Depending on what kind of rate constant is specified (see the part of the wiki on Theory), input should be of one of the following forms:
 
     <rate_name>  f    <value>
     <rate_name>  a    <A>  <Ea>
@@ -165,8 +165,34 @@ Here, the second item in the line specifies what type of rate constant is specif
 
 ### Freevolume group
 
-Placeholder
+The `freevolume` group is used to specify parameters used for calculating the fractional free volume. The formula used for this calculation is as follows:
+
+![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula14.png)
+
+Input for this group should be of the following form:
+
+    <parameters>   <value>
+
+Available parameters are:
+
+    vf0        The constant vf,0 in the above formula, which  is 
+               is the fractional free volume when the temperature
+               of the system is equal to its glass transition 
+               temperature.
+    tgm        The glass transition temperature of the system at
+               t = 0, in K.
+    tgp        The glass transition temperature of the system at
+               complete conversion (i.e. the polymer), in K.
+    alpham     The volume expansion coefficient of the system at
+               t = 0, in 1/K.
+    alphap     The volume expansion coefficient of the system at
+               complete conversion, in 1/K.
+
 
 ### Enthalpies group
 
-Placeholder
+The `enthalpies` group is used to define enthalpies of reaction of reactions specified in the _reactions_ group. Input for this group should be of the following form:
+
+    <reaction_name>  <value>
+
+where `<reaction_name>` is the name of the reaction as defined in the _reactions_ group and `<value>` is the enthalpy of reaction for this reaction, in kJ/mol.
