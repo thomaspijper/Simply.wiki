@@ -4,4 +4,4 @@ The purpose of the monomer audit is to verify the consistency of the calculation
 
 **When using MS-MPI, screen output of the different nodes gets mixed up**
 
-This issue has so far only been observed with MS-MPI, not with some of the MPI implementations available on Linux. No solution is currently available.
+This issue has so far only been observed with MS-MPI, not with some of the MPI implementations available on Linux. It is a purely cosmetic issue. No solution is currently available.
