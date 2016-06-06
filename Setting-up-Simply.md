@@ -20,4 +20,6 @@ Using Simply on Windows systems (Windows 7 or newer) requires the following soft
 
 With the above installed, copy the file `Makefile-MSVC` in `.\simulator\Makefiles\` to `.\simulator\` and rename the file to `Makefile`. Finally, open the Makefile in a text editor and check if the paths specified at the top of the file are correct. If you installed Visual Studio and MS-MPI to their default folders the paths should be correct, assuming you're using a 64-bit version of Windows.
 
+Finally, go to the Windows _Control Panel_, then _System_. Click on _Advanced System Settings_, then on the _Environment Variables_. Here, edit the `Path` variable and add the line `C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC\bin` (again assuming you installed Visual Studio to its default folder). Note that paths specified here should be separated by a semicolon.
+
 In theory, it should be possible to use MinGW-w64 as a compiler as well. However, setting this up takes some more effort as linking applications to MS-MPI with MinGW-w64 is far from straightforward. I've never attempted to do this myself. I do know that some (outdated?) instructions on how to achieve this float around on the Internet, so if you're interested you may have look at these.
