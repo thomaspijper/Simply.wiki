@@ -19,16 +19,24 @@ The generator program converts the plain text input file into a C header file. U
 
 **Linux**
 
-On Linux systems, the simulator program can be compiled using the command `make` (which should be given while in the simulator folder). This results in the creation of an executable named `simply`. Once the simulation is complete and the output files have been copied elsewhere, the command `make clean` can be used to delete the binary and the `.o` object files that were created during compilation. Important: this also deletes the `.csv` output files!
+On Linux systems, the simulator program can be compiled using the command `make` (which should be given while in the `./simulator` folder). This results in the creation of an executable named `simply`. Once the simulation is complete and the output files have been copied elsewhere, the command `make clean` can be used to delete the binary and the `.o` object files that were created during compilation. Important: this also deletes the `.csv` output files!
 
 **Windows**
 
-Compilation on Windows requires a little bit more effort compared to compilation on Linux. 
+Compilation on Windows requires a little bit more effort compared to compilation on Linux. You can compile using Visual Studio's developer command prompt, however, I prefer to compile from the normal command prompt. Open a command prompt, navigate to `C:\Program Files (x86)\Microsoft Visual Studio 14.0\VC`, then issue the command `vcvarsall.bat amd64`. This sets all the environmental variables required for compiling on the command line. The command will have to issued each time you (re)open the command prompt.
+
+From here on, compiling is straightforward. While in the `simulator` folder, type `nmake` to compile the simply. Once the simulation is complete and the output files have been copied elsewhere, the command `nmake clean` can be used to delete the binary and as well as various intermediary files that were created during compilation. Important: this also deletes the `.csv` output files!
 
 ### Using the simulator program
 
-Placeholder
+Running the simulator program as a single process is achieved by directly running the executable. Running the simulator program in parallel should however be done through the `mpiexec` or `mpirun` program (depending on which MPI implementation you installed). A typical command is as follows:
+
+    mpiexec -np 4 simply > output.txt 2>&1
+
+This starts a run on 4 nodes and writes all screen output to the file `output.txt`. The addition of `2>&1` causes error messages to be written to the output file as well.
 
 ### Output
 
-Placeholder
+Output files written by the simulator program as in the csv format. Files written during simulation which can be used to track the evolution of the system are `concentrations.csv` and `rates.csv`. The former file contains the concentrations of all species as well as the conversion. Optionally, the temperature and moments of the distributions (including averaged chain lengths and polydispersity index) are written as well. The latter file contains the rate constants of all reactions.
+
+Upon completion of the simulation, Simply writes detailed information regarding particle counts and chain lengths for each polymeric species. These files are named `<name>-<time>.csv` where `<name>` is the name of the species and `<time>` is the simulation time at which the simulation reached completion.
