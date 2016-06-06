@@ -37,7 +37,7 @@ Running the simulator program as a single process is achieved by directly runnin
 
 This starts a run on 4 nodes and writes all screen output to the file `output.txt`. The addition of `2>&1` causes error messages to be written to the output file as well.
 
-The simulator program accepts various optional command line options that can be used to adjust certain parameters of the simulator program (without the need to recompile). These are as follows:
+The simulator program accepts optional command line options that can be used to adjust some parameters of the simulator program (without the need to recompile). These are as follows:
 
     -s <seed>            Specifies a seed for the pseudorandom number
                          generator. <seed> should be an integer.
