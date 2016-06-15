@@ -170,7 +170,7 @@ The arm index has the following meanings:
     Complex  +  Complex  ->  Complex  +  None
     # No function
 
-Note: because of how input files are parsed, the arm index should _always_ be used, even if it has no purpose. This may be improved upon in a future release.
+Note: because of how input files are parsed, the arm index should _always_ be specified, even if it has no purpose. This may be improved upon in a future release.
 
 ### Rates group
 
