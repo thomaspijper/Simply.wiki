@@ -125,7 +125,7 @@ The `reactions` groups is used to specify all chemical processes. Each line desc
 
 Here, `<reaction_name>` is the unique name of the reaction, `<rate_constant>` is a rate constant defined in the _rates_ group, and reactants and products are species described in the _molecules_  group. The `=`, `+`, and `->` signs should be used verbatim and are used to interpret the line correctly (as well as make it more readable to the user). As noted earlier, any number of spaces or tabs may be used to separate these names and signs. A line may not contain more than two reactants and two products.
 
-Whenever a complex species is used as a reactant, an arm index should be specified by by adding it to the species name, in between square brackets. An example:
+Whenever a _complex_ species is used as a reactant, an arm index should be specified by adding it to the end of the species name, in between square brackets. An example:
 
     begin molecules
       poly     P   
@@ -144,7 +144,7 @@ The arm index has the following meanings:
     # No function
     
     Complex  +  None     ->  Poly     +  Poly
-    # Arm index specifies the chain which becomes the first Poly product
+    # Arm index specifies the chain to become the first Poly product
     
     Complex  +  None     ->  Complex  +  None
     # No function
@@ -170,7 +170,7 @@ The arm index has the following meanings:
     Complex  +  Complex  ->  Complex  +  None
     # No function
 
-Note: because of how the input file is parsed, the arm index should _always_ be used, even if it has no purpose. This may be improved upon in a future release.
+Note: because of how input files are parsed, the arm index should _always_ be used, even if it has no purpose. This may be improved upon in a future release.
 
 ### Rates group
 
