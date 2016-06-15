@@ -123,7 +123,54 @@ The `reactions` groups is used to specify all chemical processes. Each line desc
     <reaction_name>  <rate_name>  =  <reactant1>                  ->  <product1>  +  <product2>
     <reaction_name>  <rate_name>  =  <reactant1>  +  <reactant2>  ->  <product1>  +  <product2>
 
-Here, `<reaction_name>` is the unique name of the reaction, `<rate_constant>` is a rate constant defined in the _rates_ group, and reactants and products are species described in the _molecules_  group. The `=`, `+`, and `->` signs should be used verbatim and are used to interpret the line correctly (as well as make it more readable to the user). As noted earlier, any number of spaces or tabs may be used to separate these names and signs. A line may not contain more than two reactants and/or products.
+Here, `<reaction_name>` is the unique name of the reaction, `<rate_constant>` is a rate constant defined in the _rates_ group, and reactants and products are species described in the _molecules_  group. The `=`, `+`, and `->` signs should be used verbatim and are used to interpret the line correctly (as well as make it more readable to the user). As noted earlier, any number of spaces or tabs may be used to separate these names and signs. A line may not contain more than two reactants and two products.
+
+Whenever a complex species is used as a reactant, an arm index should be specified by by adding it to the species name, in between square brackets. An example:
+
+    begin molecules
+      poly     P   
+      poly     P_RAFT
+      complex  Q        2
+    end molecules
+    
+    begin reactions
+      fragmentation1   k_frag   =   Q[0]     ->    P    +    P_RAFT
+      fragmentation2   k_frag   =   Q[1]     ->    P    +    P_RAFT
+    end reactions
+
+The arm index has the following meanings:
+
+    Complex  +  None     ->  Poly     +  None
+    # No function
+    
+    Complex  +  None     ->  Poly     +  Poly
+    # Arm index specifies the chain which becomes the first Poly product
+    
+    Complex  +  None     ->  Complex  +  None
+    # No function
+    
+    Complex  +  None     ->  Complex  +  Simple
+    # Arm index specifies the chain from which the Simple species is cleaved
+    
+    Complex  +  None     ->  Complex  +  Poly
+    # Arm index specifies the chain which dissociates from the complex
+    
+    Complex  +  Simple   ->  Complex  +  None
+    # Arm index specifies the chain to which the Simple species is added
+    
+    Complex  +  Poly     ->  Poly     +  None
+    # No function
+    
+    Complex  +  Poly     ->  Complex  +  None
+    # Arm index specifies the position at which the chain in inserted
+    
+    Complex  +  Complex  ->  Poly     +  None
+    # No function
+    
+    Complex  +  Complex  ->  Complex  +  None
+    # No function
+
+Note: because of how the input file is parsed, the arm index should _always_ be used, even if it has no purpose. This may be improved upon in a future release.
 
 ### Rates group
 
