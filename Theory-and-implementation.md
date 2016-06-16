@@ -34,7 +34,7 @@ From this initial state, the Monte Carlo algorithm proceeds as follows:
 
 reaction _n_ is the reaction to be performed.
 
-2) The chosen reaction is performed and the particle counts of the species involved are adjusted. If the reaction involves one or two polymeric species, the reacting chain lengths are chosen using two new random numbers on the interval _(0,1)_.
+2) The chosen reaction is performed and the particle counts of the species involved are adjusted. If the reaction involves one or two polymeric species, the reacting chain lengths are chosen using new random numbers on the interval _(0,1)_. (Note: formally, an interval of [0,1] should be used, but this is not possible due to limitations of the PRNG. It is expected that an interval of (0,1) produces virtually identical results.)
 
 3) The time _t_ is advanced according to the formula:
 
