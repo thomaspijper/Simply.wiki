@@ -4,4 +4,12 @@ The purpose of the monomer audit is to verify the consistency of the calculation
 
 **When using MS-MPI, screen output of the different nodes gets mixed up**
 
-This issue has so far only been observed with MS-MPI, not with some of the MPI implementations available on Linux. It is a purely cosmetic issue. No solution is currently available.
+This issue has so far only been observed with MS-MPI, not with some of the MPI implementations available on Linux. It is a purely cosmetic issue. A solution is currently being worked on.
+
+**The calculation aborts with the message _warning: state too big (stirr), not yet dealt with_**
+
+This occasionally happens when running calculation in parallel. A solution is being worked on. In the meantime, a workaround for this issue is as follows:
+
+1. Open simply.c
+2. Go to line 2345
+3. Increase the multiplication factor of _1.2_ to a value where the error message no longer appears. A factor of _1.4_ generally suffices.
