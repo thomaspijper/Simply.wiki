@@ -37,4 +37,4 @@ Although I do not support it, compiling the simulator program as 32-bit will lik
 
 **Will Simply run on UNIX-based systems other than Linux?**
 
-I expect Simply to run on BSD and OS X systems as well but have never tried. Please let me know if you have tested this.
+I expect Simply to run on BSD and OS X/macOS systems as well but have never tried. Please let me know if you have tested this.
