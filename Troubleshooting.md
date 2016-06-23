@@ -4,7 +4,7 @@ The purpose of the monomer audit is to verify the consistency of the calculation
 
 **Simply sometimes reports that the worker time or reduce time is 0 microseconds**
 
-This has been observed on Windows and stems from the fact that on Windows timings are retrieved with only millisecond resolution. As such, any time interval shorter than a full millisecond is reported as 0.
+This has been observed on Windows and stems from the fact that on Windows timings are currently retrieved with only millisecond resolution. As such, any time interval shorter than a full millisecond is reported as 0.
 
 **When using MS-MPI, screen output of the different nodes gets mixed up**
 
