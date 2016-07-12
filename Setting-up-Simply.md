@@ -16,7 +16,7 @@ Using Simply on Windows systems (Windows 7 or newer) requires the following soft
 
 * Microsoft Visual Studio 2015. The Community and Express editions ([link](https://www.visualstudio.com/vs-2015-product-editions)) should both work. Which of these versions to use depends on your organization; the use of the Community edition is limited for enterprise organizations. In addition to the Visual Studio C++ Compiler, the code should be compatible with the Intel C++ compiler although I'm not able to verify this.
 * Python 2.7 (or newer) or 3.5 (or newer). Simply has been tested with Python 2.7.11 and 3.5.1, but older versions of the 2.x and 3.x branches may work as well. Python can be obtained from [here](https://www.python.org/downloads/).
-* An MPI implementation. For Windows, the only MPI implementation I can recommend is Microsoft's. MS-MPI v7.1 can be obtained from the [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=52981). Both packages, _MSMpiSetup.exe_ and _msmpisdk.msi_, should be installed.
+* An MPI implementation. For Windows, the only MPI implementation I can recommend is Microsoft's. MS-MPI v7.1 can be obtained from the [Microsoft Download Center](https://www.microsoft.com/en-us/download/details.aspx?id=52981). Both packages, _MSMpiSetup.exe_ and _msmpisdk.msi_, should be installed (to their default locations).
 
 With the above installed, copy the file `Makefile-MSVC` in `.\simulator\Makefiles\` to `.\simulator\` and rename the file to `Makefile`. Finally, open the Makefile in a text editor and check if the paths specified at the top of the file are correct. If you installed Visual Studio and MS-MPI to their default folders the paths should be correct, assuming you're using a 64-bit version of Windows.
 
