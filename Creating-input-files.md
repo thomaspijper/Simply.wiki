@@ -206,7 +206,7 @@ Here, the second item in the line specifies what type of rate constant is specif
     
     ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula15.png)
     
-    Hereby, values of <d*> correspond to the six parameters used in this function.
+    Hereby, values of `<d*>` correspond to the six parameters used in this function.
 
 * Type `ad` is identical to type `fd`, except for the rate constant being defined in terms of Arrhenius parameters.
 
@@ -215,6 +215,8 @@ Here, the second item in the line specifies what type of rate constant is specif
 The `freevolume` group is used to specify parameters used for calculating the fractional free volume. The formula used for this calculation is as follows:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula14.png)
+
+with _X_ being the conversion.
 
 Input for this group should be of the following form:
 
