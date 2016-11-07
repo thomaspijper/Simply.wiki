@@ -62,7 +62,9 @@ Available options are as follows:
                        taken place. 'synctime' is an integer that specifies the
                        interval in seconds (default is 5). 'syncevents' is an
                        integer that specified the interval in events (default is
-                       500000 or 5e+5).
+                       500000 or 5e+5). Note that 'syncevents' refers to the total
+                       number of events, not the number of events on each individual 
+                       node.
 
     maxwalltime        An integer that specifies the maximum computational (wall)
                        time, in minutes. When the wall time has been exceeded,
