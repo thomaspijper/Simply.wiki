@@ -196,7 +196,7 @@ Here, the second item in the line specifies what type of rate constant is specif
     
     ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula12.png)
     
-    with the 'diffusion' part being calculated as follows:
+    with the 'diffusion' part being calculated as follows (`Xn` being the number-average chain length):
     
     ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula13.png)
     
