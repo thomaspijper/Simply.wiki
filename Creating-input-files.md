@@ -65,7 +65,7 @@ Available options are as follows:
                        time, in minutes. When the wall time has been exceeded,
                        the simulation will be ended after the next synchronization.
                        The default value is 0, meaning the simulation will not end
-                       until it is complete.
+                       until it is considered to be complete.
 
     maxsimtime
     maxevents
@@ -96,10 +96,19 @@ Available options are as follows:
                        heating.
 
     longchainsupport   A flag that can be used to increase the maximum allowed
-                       chain length from 65,536 to 4,294,967,295. Allowed values
-                       are 0 (= 65,536 max) and (= 4,294,967,295 max). The 
+                       chain length from 32,767 to 4,294,967,295. Allowed values
+                       are 0 (= 32,767 max) and (= 4,294,967,295 max). The 
                        default is 0. Increasing the maximum allowed chain length
-                       will cause Simply to use twice as much system memory.
+                       effects a small decrease in performance and is expected
+                       to double the memory requirements.
+
+    usefactor2         A flag that affects whether or not rate constants for 
+                       bimolecular reactions with identical reactants (such as 
+                       termination reactions) should be multiplied by a factor 2.
+                       A value of 0 disables use of this factor (default is 1).
+                       For a discussion of this topic, see: "On the Incorrectness 
+                       of the Factor 2 in the Radical Termination Equation" by R. 
+                       Szymanski (DOI: 10.1002/mats.201000048).
 
 ### Molecules group
 
