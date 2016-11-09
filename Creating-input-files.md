@@ -48,23 +48,18 @@ Available options are as follows:
                        calculated unless needed for the calculation of rate constants.
                        A value of 1 causes these parameters to be always calculated.
 
-    syncmethod
     syncsimtime
-    syncevents         Three keywords that are used to determine the how often 
-                       synchronization takes place. During synchronization, particles
-                       are redistributed between the different processes (a cyber-
+    syncevents         Two keywords that are used to determine how often synchronization 
+                       should take place. During synchronization, particles are 
+                       redistributed between the different processes (making it the
                        equivalent of stirring) and output is written to screen and 
-                       files. 'syncmethod' can have one of two values: 'simtime'
-                       and 'events'. The default is 'simtime', which causes
-                       synchronization to take at a certain interval of simulated
-                       time (not wall time). 'events' causes synchronization to
-                       take places after a certain number of reaction events have
-                       taken place. 'synctime' is an integer that specifies the
-                       interval in seconds (default is 5). 'syncevents' is an
-                       integer that specified the interval in events (default is
-                       500000 or 5e+5). Note that 'syncevents' refers to the total
-                       number of events, not the number of events on each individual 
-                       node.
+                       files. 'syncsimtime' is an integer that specifies an interval of 
+                       simulated time (in seconds) for synchronization. 'syncevents' is 
+                       an integer that specified the interval in events. Note that this 
+                       is the total number of events, not the number of events in each 
+                       individual process. There is no default for these keywords, so
+                       at least one will need to be specified. It is possible to specify
+                       both; Simply will then use both criteria.
 
     maxwalltime        An integer that specifies the maximum computational (wall)
                        time, in minutes. When the wall time has been exceeded,
