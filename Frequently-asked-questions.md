@@ -35,6 +35,6 @@ It is reported that Simply benefits from Hyper-threading, though the exact speed
 
 Although I do not support it, compiling the simulator program as 32-bit may work. I have not tested this.
 
-**Will Simply run on UNIX-based systems other than Linux?**
+**Will Simply run on systems other than Linux and Windows?**
 
 I expect Simply to work on BSD systems but have not tried. Please let me know if you have tested this. In addition, I expect Simply to work on OS X/macOS systems though some minor code modifications to the C code will likely be needed.
