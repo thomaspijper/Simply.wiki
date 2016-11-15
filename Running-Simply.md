@@ -40,19 +40,24 @@ This starts a run on 4 nodes and writes all screen output to the file `output.tx
 The simulator program accepts optional command line options that can be used to adjust some parameters of the simulator program (without the need to recompile). These are as follows:
 
     -s <seed>            Specifies a seed for the pseudorandom number
-                         generator. <seed> should be an integer.
+    --seed <seed>        generator. <seed> should be an integer.
+
     -e <events>          Specifies the synchronization interval in terms
-                         of reaction events. This option only has an 
+    --events <events>    of reaction events. This option only has an 
                          effect if 'syncmethod' was set to 'events'. 
-                         <events> should be an integer.
+                         <events> should be an integer. A value of '0'
+                         disables the use of this synchronization criterion.
+
     -s <simtime>         Specifies the synchronization interval in terms
-                         of simulation time. This option only has an 
+    --simtime <simtime>  of simulation time. This option only has an 
                          effect if 'syncmethod' was set to 'simtime'. 
-                         <simtime> should be a float.
-    -h                   Prints information about the available command
+                         <simtime> should be an integer. A value of '0'
+                         disables the use of this synchronization criterion.
+
+    -h, --help           Prints information about the available command
                          line options.
 
-_Note: command line options are currently only supported on Linux._
+Note: `<events>` and `<simtime>` may not be set to 0 at the same time.
 
 
 ### Output
