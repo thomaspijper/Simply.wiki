@@ -1,6 +1,6 @@
 ### Using the generator program
 
-The generator program converts the plain text input file into a C header file. Using it is simple: just run the generator with the `generateCode.py` file and input the name of the input file. If the input file does not reside in the same folder as `generateCode.py`, the path should be specified as well. The generator program will then create a file named `genpolymer.h`, which is the C header file required to compile the simulator program.
+The generator program converts the plain text input file into a C header file. Using it is simple: just run the generator with the `generateCode.py` file and input the name of the input file. If the input file does not reside in the same folder as `generateCode.py`, the path should be specified as well. The generator program will then create a file named `genpolymer.h`, which is the C header file required to compile the simulator program. This header file should be present in the `simulator` folder to proceed with the compilation.
 
 `generateCode.py` accepts the following optional command line options:
 
