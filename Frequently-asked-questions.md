@@ -33,8 +33,8 @@ It is reported that Simply benefits from Hyper-threading, though the exact speed
 
 **Can I compile Simply as a 32-bit application instead of a 64-bit one?**
 
-Although I do not support it, compiling the simulator program as 32-bit will likely work. However, the explicit storage of chain lengths typically requires a large amount of memory, so you may run into memory limitation problems quite quickly.
+Although I do not support it, compiling the simulator program as 32-bit may work. I have not tested this.
 
 **Will Simply run on UNIX-based systems other than Linux?**
 
-I expect Simply to run on BSD and OS X/macOS systems as well but have never tried. Please let me know if you have tested this.
+I expect Simply to work on BSD systems but have not tried. Please let me know if you have tested this. In addition, I expect Simply to work on OS X/macOS systems though some minor code modifications to the C code will likely be needed.
