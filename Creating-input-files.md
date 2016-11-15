@@ -54,8 +54,8 @@ Available options are as follows:
                        redistributed between the different processes (making it the
                        equivalent of stirring) and output is written to screen and 
                        files. 'syncsimtime' is an integer that specifies an interval of 
-                       simulated time (in seconds) for synchronization. 'syncevents' is 
-                       an integer that specified the interval in events. Note that this 
+                       simulated time (in milliseconds) for synchronization. 'syncevents'
+                       is an integer that specified the interval in events. Note that this 
                        is the total number of events, not the number of events in each 
                        individual process. There is no default for these keywords, so
                        at least one will need to be specified. It is possible to specify
