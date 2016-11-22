@@ -1,6 +1,6 @@
 ### Input structure
 
-Simply's input files structure makes use of groups which contain all data. Each group starts with a line that states `begin <groupname>` and ends with a line that states `end <groupname>`. In between these lines, the rules for input layout are very strict -- not even a blank line is allowed. Outside of groups, the user can write whatever they want as these lines are ignored. Lines of data can contain only alphanumerical characters as well as a few special characters such as the underscore. Words/values may be separated by any number of spaces and/or tabs.
+Simply's input files structure makes use of groups which contain all data. Each group starts with a line that states `begin <groupname>` and ends with a line that states `end <groupname>`. In between these lines, the rules for input formatting are very strict -- each line should follow the formatting as described on this page. Lines of data may contain only alphanumerical characters as well as a few special characters such as the underscore. Words/values may be separated by any number of spaces and/or tabs. Lines can be commented out by starting them with a hash tag. In addition, blank lines are ignored as well. Outside of groups, the user can write whatever is desired as these lines are ignored.
 
 The following group names are accepted by Simply:
 
