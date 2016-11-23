@@ -6,7 +6,7 @@ The generator program converts the plain text input file into a C header file. U
 
     -i <input_file>      Specifies the name (optionally including the path)
                          of the input file.
-    -i <output_file>     Specifies the name (optionally including the path)
+    -o <output_file>     Specifies the name (optionally including the path)
                          of the output file. Note that the file should be 
                          ultimately be called genpolymer.h, otherwise the
                          simulator program will not compile successfully.
