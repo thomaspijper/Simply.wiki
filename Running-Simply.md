@@ -40,19 +40,26 @@ This starts a run on 4 nodes and writes all screen output to the file `output.tx
 The simulator program accepts optional command line options that can be used to adjust some parameters of the simulator program (without the need to recompile). These are as follows:
 
     -s <seed>            Specifies a seed for the pseudorandom number
-    --seed <seed>        generator. <seed> should be an integer.
+    --seed=<seed>        generator. <seed> should be an unsigned integer.
 
     -e <events>          Specifies the synchronization interval in terms
-    --events <events>    of reaction events. This option only has an 
+    --events=<events>    of reaction events. This option only has an 
                          effect if 'syncmethod' was set to 'events'. 
-                         <events> should be an integer. A value of '0'
-                         disables the use of this synchronization criterion.
+                         <events> should be an unsigned integer. A value
+                         of '0' disables the use of this synchronization
+                         criterion.
 
     -s <simtime>         Specifies the synchronization interval in terms
-    --simtime <simtime>  of simulation time (ms). This option only has an 
+    --simtime=<simtime>  of simulation time (ms). This option only has an 
                          effect if 'syncmethod' was set to 'simtime'. 
-                         <simtime> should be an integer. A value of '0'
-                         disables the use of this synchronization criterion.
+                         <simtime> should be an unsigned integer. A value
+                         of '0' disables the use of this synchronization
+                         criterion.
+
+    -o <path>            Provides the path to which output will be written.
+    --output=<path>      This may be an absolute or relative path. The
+                         default is to use the path from which Simply's
+                         executable was run.
 
     -h, --help           Prints information about the available command
                          line options.
