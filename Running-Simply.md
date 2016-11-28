@@ -49,7 +49,7 @@ The simulator program accepts optional command line options that can be used to 
                          of '0' disables the use of this synchronization
                          criterion.
 
-    -s <simtime>         Specifies the synchronization interval in terms
+    -t <simtime>         Specifies the synchronization interval in terms
     --simtime=<simtime>  of simulation time (ms). This option only has an 
                          effect if 'syncmethod' was set to 'simtime'. 
                          <simtime> should be an unsigned integer. A value
