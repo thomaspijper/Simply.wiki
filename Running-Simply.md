@@ -69,6 +69,21 @@ Note: `<events>` and `<simtime>` may not be set to 0 at the same time.
 
 ### Output
 
-Output files written by the simulator program are in the csv format. Files that are written during simulation and that can be used to follow the evolution of the system are `concentrations.csv` and `rates.csv`. The former file contains the concentrations of all species as well as the conversion. Optionally, the temperature and moments of the distributions (including averaged chain lengths and polydispersity index) are written as well. The latter file contains the rate constants of all reactions.
+Output files written by the simulator program are in the csv format (semicolon delimited). The following files report the evolution of the system:
 
-Upon completion of the simulation, Simply writes detailed information regarding particle counts and chain lengths for each polymeric species. The corresponding files are named `<name>-<time>.csv` where `<name>` is the name of the species and `<time>` is the simulation time at which the simulation reached completion.
+    concentration.csv    Reports the concentrations of all species on node
+                         0. Optionally, the moments of distribution, 
+                         averaged chain lengths and PDI are reported as 
+                         well.
+
+    rates.csv            Reports the rate of each reaction on node 0.
+
+    ratecoeffs.csv       Reports the rate coefficient for each reaction on 
+                         node 0.
+
+    reactionevents.csv   Reports the total number of events for each 
+                         reaction on all nodes.
+
+In addition, each file reports the conversion and (optionally) the temperature of the system. Note that these files are updated during synchronization -- as such, the synchronization interval determines the update frequency.
+
+Upon completion of the simulation, Simply writes detailed information regarding the chain lengths and their particle counts / concentrations for each polymeric species (the sum of all nodes). The corresponding files are named `<name>-<time>.csv` where `<name>` is the name of the species and `<time>` is the simulation time at which the simulation reached completion.
