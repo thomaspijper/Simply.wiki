@@ -61,6 +61,9 @@ The simulator program accepts optional command line options that can be used to 
                          default is to use the path from which Simply's
                          executable was run.
 
+    -n <name>            The name of the simulation. This name will be used
+    --simname=<name>     as a prefix in the filename of each output file.
+
     -h, --help           Prints information about the available command
                          line options.
 
