@@ -2,7 +2,7 @@
 
 Using Simply on Linux systems requires the following software to be installed:
 
-* GCC. Simply has been tested with GCC 5.2, but it will likely work with other versions of GCC as well. In addition, the code should be compatible with the Intel C++ compiler although I'm not able to verify this.
+* GCC. Simply has been tested with GCC 5.2, but it will likely work with all versions of GCC >= 4.3. In addition, the code should be compatible with the Intel C++ compiler although I'm not able to verify this.
 * Python 2.7 (or newer) or 3.5 (or newer). Simply has been tested with Python 2.7.11 and 3.5.1, but older versions of the 2.x and 3.x branches may work as well.
 * An MPI implementation. Simply has been tested with OpenMPI, but should work with other MPI implementations as well.
 
