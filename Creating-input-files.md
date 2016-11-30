@@ -178,7 +178,7 @@ The arm index has the following meanings:
     # No function
     
     Complex  +  Poly     ->  Complex  +  None
-    # Arm index specifies the position at which the chain in inserted
+    # Arm index specifies the position at which the chain is inserted
     
     Complex  +  Complex  ->  Poly     +  None
     # No function
