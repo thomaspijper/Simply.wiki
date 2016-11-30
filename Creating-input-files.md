@@ -98,9 +98,9 @@ Available options are as follows:
     longchainsupport   A flag that can be used to increase the maximum allowed
                        chain length from 32,767 to 4,294,967,295. Allowed values
                        are 0 (= 32,767 max) and (= 4,294,967,295 max). The 
-                       default is 0. Increasing the maximum allowed chain length
-                       effects a small decrease in performance and is expected
-                       to double the memory requirements.
+                       default value is 0. Increasing the maximum allowed chain 
+                       length effects a small decrease in performance and is 
+                       expected to double the memory requirements.
 
     usefactor2         A flag that affects whether or not rate constants for 
                        bimolecular reactions with identical reactants (such as 
@@ -109,6 +109,16 @@ Available options are as follows:
                        For a discussion of this topic, see: "On the Incorrectness 
                        of the Factor 2 in the Radical Termination Equation" by R. 
                        Szymanski (DOI: 10.1002/mats.201000048).
+
+    monomeraudit       A flag that enables / disables use of the monomer audit.
+                       The monomer audit is a check during which the lengths of 
+                       all polymer chains + the number of unreacted monomer 
+                       particles is compared with the initial number of monomer 
+                       particles. A discrepancy indicates a potential error in 
+                       defining the simulation or an error that occurred during 
+                       calculation or synchronization. A value of 0 disables the
+                       monomer audit. The default value is 1. 
+
 
 ### Molecules group
 
