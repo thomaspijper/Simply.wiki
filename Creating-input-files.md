@@ -37,9 +37,18 @@ Available options are as follows:
                        is not. Multiple species must be separated with commas.
 
     seed               An integer that is used to seed the random number generator.
-                       Changing the seed will cause the result of the simulation to 
-                       change. There is no default; in absence of a specified value, a 
-                       seed will be chosen at random (the process's PID will be used).
+                       Each process will add its MPI rank to the seed in order to 
+                       generate random numbers different from those of other nodes. 
+                       There is no default; in absence of a specified value, a seed 
+                       will be chosen at random (each node will use the PID of its 
+                       process).
+
+    changeseed         A flag used to specify whether or not the random number 
+                       generator should be reseeded after each synchronization step.
+                       The seed will be chosen at random (the sum of the last reduce 
+                       time in microseconds and the process's PID). Allowed values
+                       are 0 and 1. The default is 0, meaning the number generator
+                       will not be reseeded.
 
     calcdist           A flag which can be used to control the calculation of the 
                        moments of the distribution, the number-averaged and weight-
