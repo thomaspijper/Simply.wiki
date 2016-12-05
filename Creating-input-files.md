@@ -46,9 +46,10 @@ Available options are as follows:
     changeseed         A flag used to specify whether or not the random number 
                        generator should be reseeded after each synchronization step.
                        The seed will be chosen at random (the sum of the last reduce 
-                       time in microseconds and the process's PID). Allowed values
-                       are 0 and 1. The default is 0, meaning the number generator
-                       will not be reseeded.
+                       time in microseconds and the process's PID, both of which are
+                       first multiplied with a random number on the interval (0,1)).
+                       Allowed values are 0 and 1. The default is 0, meaning the 
+                       number generator will not be reseeded.
 
     calcdist           A flag which can be used to control the calculation of the 
                        moments of the distribution, the number-averaged and weight-
