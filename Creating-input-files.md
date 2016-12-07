@@ -106,8 +106,8 @@ Available options are as follows:
                        heating.
 
     longchainsupport   A flag that can be used to increase the maximum allowed
-                       chain length from 32,767 to 4,294,967,295. Allowed values
-                       are 0 (= 32,767 max) and (= 4,294,967,295 max). The 
+                       chain length from 65,535 to 4,294,967,295. Allowed values
+                       are 0 (= 65,535 max) and (= 4,294,967,295 max). The 
                        default value is 0. Increasing the maximum allowed chain 
                        length effects a small decrease in performance and is 
                        expected to double the memory requirements.
