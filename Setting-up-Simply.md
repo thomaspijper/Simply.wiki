@@ -8,7 +8,7 @@ Using Simply on Linux systems requires the following software to be installed:
 
 Obtaining and installing these software packages differs which each Linux distribution, so I cannot provide instructions for this.
 
-With the above packages installed, copy the file `Makefile-GCC`in `./simulator/Makefiles/` to `./simulator/` and rename the file to `Makefile`. You can finally make some adjustments to the compiler settings contained in the Makefile, but typically this should not be necessary. The use of GCC's auto-vectorization capabilities is expected to give a performance boost, though this is yet to be tested.
+With the above packages installed, copy the file `Makefile-GCC`in `./simulator/Makefiles/` to `./simulator/` and rename the file to `Makefile`. You can finally make some adjustments to the compiler settings contained in the Makefile, but typically this should not be necessary. The use of GCC's auto-vectorization capabilities should give a performance boost, though this is yet to be tested.
 
 Use of Clang/LLVM is not supported but is likely to be possible, provided you are able to configure the MPI wrapper accordingly.
 
