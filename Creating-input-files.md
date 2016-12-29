@@ -250,7 +250,7 @@ Input for this group should be of the following form:
 
 Available parameters are:
 
-    vf0        The constant vf,0 in the above formula, which  is 
+    vf0        The constant vf,0 in the above formula, which is 
                is the fractional free volume when the temperature
                of the system is equal to its glass transition 
                temperature.
