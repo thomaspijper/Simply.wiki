@@ -16,7 +16,7 @@ in the case of identical reacting species. As the rate constant _ki_ must be in 
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula4.png)
 
-whereby an additional multiplication by 2 is required in the case of identical reacting species. It should be noted that these transformations are automatically made by Simply’s generator program and should not be performed by the user.
+whereby an additional multiplication by 2 can optionally be used in the case of identical reacting species. It should be noted that these transformations are automatically made by Simply’s generator program and should not be performed by the user.
 
 Each chemical rate _Ri_ is then converted to a probability _Pi_ according to the formula:
 
