@@ -103,6 +103,8 @@ where _kd,0_ is a constant value (in either 1/s or L/(mol s) depending on the re
 
 Here, _vf,0_ is a constant, _alpha_ is the volume expansion coefficient (in 1/K), _T_ is the temperature (in K), _Tg_ is the glass transition temperature (in K), and _x_ is the conversion (which ranges from 0 to 1). Subscripts _M_ and _P_ refer to monomer and polymer, respectively.
 
+It is possible to give _kd_ an additional term, consisting of another rate constant multiplied by the concentration of a user-defined species present in the simulation.
+
 It is also possible to simulate the autoacceleration effect is through to the following formula:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula15.png)
