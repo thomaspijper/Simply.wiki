@@ -28,7 +28,7 @@ From this initial state, the Monte Carlo algorithm proceeds as follows:
 <br/>
 <br/>
 
-1) A random number _u_ is calculated by multiplying a random number on the interval _(0,1]_ by the cumulative probability ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula6.png). For a reaction with an index _n_ in the range _1 ≤ n ≤ r_, if _u_ lies in the range:
+1) A random number _u_ is calculated. For a reaction with an index _n_ in the range _1 ≤ n ≤ r_, if _u_ lies in the range:
 
 ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula7.png)
 
