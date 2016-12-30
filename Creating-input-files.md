@@ -204,8 +204,10 @@ The `rates` group is used to specify the rate constants of the reactions specifi
 
     <rate_name>  f    <value>
     <rate_name>  a    <A>  <Ea>
-    <rate_name>  fps  <value>  <kd,0>  <A>  <B>
-    <rate_name>  aps  <A>  <Ea>  <kd,0>  <A>  <B>
+    <rate_name>  fp   <value>  <kd,0>  <A'>  <B>
+    <rate_name>  ap   <A>  <Ea>  <kd,0>  <A'>  <B>
+    <rate_name>  fpr  <value>  <kd,0>  <A'>  <B>  <value2>  <species name>
+    <rate_name>  apr  <A>  <Ea>  <kd,0>  <A'>  <B>  <A_2>  <Ea_2>  <species name>
     <rate_name>  fd   <value>  <d1>  <d2>  <d3>  <d4>  <d5>  <d6>
     <rate_name>  ad   <A>  <Ea>  <d1>  <d2>  <d3>  <d4>  <d5>  <d6>
 
@@ -216,7 +218,7 @@ Here, the second item in the line specifies what type of rate constant is specif
     
     ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula11.png)
 
-* Type `fps` specifies a rate constant that consists of a 'chemical' part and a 'diffusion' part according to the formula:
+* Type `fp` specifies a rate constant that consists of a 'chemical' part and a 'diffusion' part according to the formula:
     
     ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula12.png)
     
@@ -224,9 +226,15 @@ Here, the second item in the line specifies what type of rate constant is specif
     
     ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula13.png)
     
-    `<value>` is a fixed value for _kc_ that should be in either 1/s or L / (mol s), depending on the reaction order. `<kd,0>` is value fo _kd,0_, also in either 1/s or L / (mol s). `<A>` and `<B>` are the values for parameters _A_ and _B_. The use of this type of rate constant also requires the user to specify parameters used to calculate the fractional free volume (see the _freevolume_  group).
+    `<value>` is a fixed value for _kc_ that should be in either 1/s or L / (mol s), depending on the reaction order. `<kd,0>` is value fo _kd,0_, also in either 1/s or L / (mol s). `<A'>` and `<B>` are the values for parameters _A_ and _B_. The use of this type of rate constant also requires the user to specify parameters used to calculate the fractional free volume (see the _freevolume_  group).
 
-* Type `aps` is identical to type `fps`, except for the 'chemical' part of the rate constant (_kc_) which is defined in terms of Arrhenius parameters.
+* Type `ap` is identical to type `fp`, except for the 'chemical' part of the rate constant (_kc_) which is defined in terms of Arrhenius parameters.
+
+* Types `fpr` and `apr` are similar to type `fp` and `ap`, respectively, but make use of an additional term _kr_:
+
+    ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula16.png)
+
+    Here, _kr_ has the form ![](https://github.com/thomaspijper/Simply/blob/master/wiki/formula17.png) with _kz_ being a rate constant that can be defined as either a constant (for `fpr`, using `<value2>`) or in terms of Arrhenius parameters (for `apr`, using `<A_2>` and `<Ea_2>`. _[Z]_ is the concentration of a species defined with `<species name>`.
 
 * Type `fd` consists of a fixed value for _kc_ multiplied by a six-parameter exponential decay function:
     
